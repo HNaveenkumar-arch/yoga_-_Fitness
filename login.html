@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="ZenFit Studio - Login">
+    <meta property="og:description" content="Access your personalized fitness journey and yoga plans.">
+    <meta name="description" content="Login to ZenFit to monitor your fitness goals and manage classes.">
+    <link rel="icon" type="image/png" href="./asset/logo_Favicon.webp">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <title>Login - ZenFit Studio</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        :root {
+            --primary-red: #C62828;
+            --dark-red: #B71C1C;
+            --white: #FFFFFF;
+            --text-dark: #333333;
+            --text-muted: #666666;
+            --active-bg: #FDEAEA;
+            --border-light: #cccccc;
+            --red-glow: 0 4px 15px rgba(198, 40, 40, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.5)),
+                url('https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat fixed;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+
+        .back-home-btn {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 10px 20px;
+            border: 1px solid var(--border-light);
+            border-radius: 30px;
+            background: var(--white);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            z-index: 100;
+        }
+
+        .back-home-btn:hover {
+            background: var(--active-bg);
+            color: var(--primary-red);
+            border-color: rgba(198, 40, 40, 0.3);
+        }
+
+
+        .preloader-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--white);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
+        }
+
+        .preloader-content {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .pulse-ring {
+            position: absolute;
+            top: -25px;
+            width: 90px;
+            height: 90px;
+            border: 3px solid transparent;
+            border-top-color: var(--primary-red);
+            border-bottom-color: var(--primary-red);
+            border-radius: 50%;
+            animation: spin 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+        }
+
+        .preloader-icon {
+            font-size: 2.5rem;
+            color: var(--primary-red);
+            margin-bottom: 30px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .preloader-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            letter-spacing: 2px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.1);
+                opacity: 0.7;
+            }
+        }
+
+
+        .login-container {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            width: 100%;
+            max-width: 450px;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            flex-direction: column;
+            padding: 40px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo img {
+            width: 140px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+        }
+
+        .header-text {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: var(--text-dark);
+            margin-bottom: 5px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .header-text p {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+
+        .role-selector {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .role-card {
+            border: 2px solid var(--border-light);
+            background: var(--white);
+            border-radius: 10px;
+            padding: 12px;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+        }
+
+        .role-card .role-top {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .role-card .role-bottom {
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .role-card.active {
+            border-color: var(--primary-red);
+            background: var(--active-bg);
+            color: var(--primary-red);
+            box-shadow: var(--red-glow);
+        }
+
+
+        .input-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 13px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px 15px;
+            background: #FAFAFA;
+            border: 1.5px solid var(--border-light);
+            border-radius: 10px;
+            outline: none;
+            font-size: 14px;
+            transition: 0.3s;
+            color: var(--text-dark);
+        }
+
+        input:focus {
+            border-color: var(--primary-red);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(198, 40, 40, 0.1);
+        }
+
+        input::placeholder {
+            color: #A0A0A0;
+        }
+
+        .field-error {
+            color: var(--primary-red);
+            font-size: 12px;
+            font-weight: 500;
+            margin-top: 6px;
+            display: none;
+            padding-left: 2px;
+        }
+
+        .pwd-wrapper {
+            position: relative;
+        }
+
+        .eye-btn {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .eye-btn:hover {
+            color: var(--primary-red);
+        }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            margin-top: -5px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .remember-me input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            accent-color: var(--primary-red);
+        }
+
+        .forgot-pwd {
+            color: var(--primary-red);
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .forgot-pwd:hover {
+            text-decoration: underline;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary-red);
+            color: var(--white);
+            border: none;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background: var(--dark-red);
+            box-shadow: 0 8px 20px rgba(198, 40, 40, 0.25);
+            transform: translateY(-2px);
+        }
+
+
+        .social-login {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .social-login p {
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .social-login p::before,
+        .social-login p::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            width: 25%;
+            height: 1px;
+            background: var(--border-light);
+        }
+
+        .social-login p::before {
+            left: 0;
+        }
+
+        .social-login p::after {
+            right: 0;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 1.5px solid var(--border-light);
+            background: var(--white);
+            color: var(--text-muted);
+            font-size: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .social-btn:hover {
+            border-color: var(--primary-red);
+            background-color: var(--primary-red);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(198, 40, 40, 0.3);
+        }
+
+        .links {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .links a {
+            color: var(--primary-red);
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+
+        input::-ms-reveal,
+        input::-ms-clear,
+        input::-webkit-credentials-auto-fill-button {
+            display: none !important;
+        }
+
+
+        @media(max-width: 600px) {
+            body {
+                align-items: flex-start;
+
+                padding-top: 80px;
+
+                padding-bottom: 30px;
+            }
+
+            .back-home-btn {
+                position: absolute;
+
+                top: 20px;
+                left: 15px;
+                padding: 8px 15px;
+                font-size: 13px;
+            }
+
+            .login-container {
+                padding: 30px 20px;
+                width: 100%;
+            }
+
+            .role-selector {
+                gap: 10px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .social-login p::before,
+            .social-login p::after {
+                width: 15%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <a href="index.html" class="back-home-btn">
+        <i class="fa-solid fa-arrow-left"></i> Back to Home
+    </a>
+
+
+
+
+
+    <div class="login-container">
+
+        <a href="index.html" class="logo">
+            <img src="./asset/red2logo.webp" alt="logo">
+        </a>
+
+        <div class="header-text">
+            <h2>Welcome Back</h2>
+            <p>Access your personalized fitness journey</p>
+        </div>
+
+
+        <div class="role-selector">
+            <div class="role-card" id="role-member">
+                <div class="role-top">
+                    <i class="fa-solid fa-user"></i> Member
+                </div>
+                <div class="role-bottom">Dashboard</div>
+            </div>
+
+            <div class="role-card active" id="role-trainer">
+                <div class="role-top">
+                    <i class="fa-solid fa-dumbbell"></i> Trainer
+                </div>
+                <div class="role-bottom">Dashboard</div>
+            </div>
+        </div>
+
+
+        <form id="loginForm" novalidate>
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="client@zenfit.com">
+                <div class="field-error" id="emailError">Please enter a valid email address</div>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <div class="pwd-wrapper">
+                    <input type="password" id="password" placeholder="••••••••">
+                    <button type="button" class="eye-btn" id="toggleEye">
+                        <i class="fa-regular fa-eye" id="eyeIcon"></i>
+                    </button>
+                </div>
+                <div class="field-error" id="pwdError">Password is required</div>
+            </div>
+
+            <div class="form-options">
+                <label class="remember-me"><input type="checkbox"> Remember me</label>
+                <a href="#" class="forgot-pwd">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn-submit" id="submitBtn">Login as Trainer</button>
+        </form>
+
+
+        <div class="social-login">
+            <p>Or continue with</p>
+            <div class="social-icons">
+                <button class="social-btn"><i class="fa-brands fa-google"></i></button>
+                <button class="social-btn"><i class="fa-brands fa-apple"></i></button>
+                <button class="social-btn"><i class="fa-brands fa-facebook-f"></i></button>
+            </div>
+        </div>
+
+        <div class="links">
+            <p>New to ZenFit? <a href="register.html">Start your journey</a></p>
+        </div>
+    </div>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+
+
+
+            let currentRole = 'trainer';
+            const memberCard = document.getElementById('role-member');
+            const trainerCard = document.getElementById('role-trainer');
+            const submitBtn = document.getElementById('submitBtn');
+
+            memberCard.addEventListener('click', () => {
+                currentRole = 'member';
+                memberCard.classList.add('active');
+                trainerCard.classList.remove('active');
+                submitBtn.innerText = 'Login as Member';
+            });
+
+            trainerCard.addEventListener('click', () => {
+                currentRole = 'trainer';
+                trainerCard.classList.add('active');
+                memberCard.classList.remove('active');
+                submitBtn.innerText = 'Login as Trainer';
+            });
+
+
+            const toggleEye = document.getElementById('toggleEye');
+            const pwdInput = document.getElementById('password');
+            const eyeIcon = document.getElementById('eyeIcon');
+
+            toggleEye.addEventListener('click', () => {
+                if (pwdInput.type === 'password') {
+                    pwdInput.type = 'text';
+                    eyeIcon.classList.remove('fa-eye');
+                    eyeIcon.classList.add('fa-eye-slash');
+                } else {
+                    pwdInput.type = 'password';
+                    eyeIcon.classList.remove('fa-eye-slash');
+                    eyeIcon.classList.add('fa-eye');
+                }
+            });
+
+
+            document.getElementById('loginForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const emailInput = document.getElementById('email');
+                const emailError = document.getElementById('emailError');
+                const pwdInput = document.getElementById('password');
+                const pwdError = document.getElementById('pwdError');
+
+                let isValid = true;
+
+
+                if (emailInput.value.trim() === '' || !emailInput.value.includes('@')) {
+                    emailError.style.display = 'block';
+                    emailInput.style.borderColor = 'var(--primary-red)';
+                    isValid = false;
+                } else {
+                    emailError.style.display = 'none';
+                    emailInput.style.borderColor = 'var(--border-light)';
+                }
+
+
+                if (pwdInput.value.trim() === '') {
+                    pwdError.innerText = 'Password is required';
+                    pwdError.style.display = 'block';
+                    pwdInput.style.borderColor = 'var(--primary-red)';
+                    isValid = false;
+                } else if (pwdInput.value.trim().length < 6) {
+                    pwdError.innerText = 'Password must be at least 6 characters';
+                    pwdError.style.display = 'block';
+                    pwdInput.style.borderColor = 'var(--primary-red)';
+                    isValid = false;
+                } else {
+                    pwdError.style.display = 'none';
+                    pwdInput.style.borderColor = 'var(--border-light)';
+                }
+
+
+                if (isValid) {
+                    submitBtn.innerText = 'Authenticating...';
+                    submitBtn.style.opacity = '0.8';
+                    submitBtn.disabled = true;
+
+                    setTimeout(() => {
+                        alert("Login Successful! Redirecting to " + currentRole + " dashboard.");
+
+                        submitBtn.innerText = 'Login as ' + (currentRole === 'member' ? 'Member' : 'Trainer');
+                        submitBtn.style.opacity = '1';
+                        submitBtn.disabled = false;
+                    }, 1500);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

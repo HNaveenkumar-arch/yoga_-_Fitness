@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly - Yoga and Fitness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+     
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="common.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-fire"></i> Brand<span>Logo</span>
+        </a>
+
+        <div class="nav-container" id="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="classes.html" class="nav-item"><i class="fa-solid fa-spa"></i> Classes</a></li>
+                <li><a href="membership.html" class="nav-item"><i class="fa-solid fa-id-card"></i> Membership</a></li>
+                <li><a href="blog.html" class="nav-item"><i class="fa-solid fa-pen-to-square"></i> Blog</a></li>
+                <li><a href="contact.html" class="nav-item active"><i class="fa-solid fa-phone"></i> Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="btn-login">Login</a>
+                <a href="register.html" class="btn-start">Get Started</a>
+            </div>
+        </div>
+
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" style="height: 100vh; padding-top: 120px; text-align: center;">
+        <h2>Scroll down to see navbar scroll animation!</h2>
+    </section>
+    <section id="classes" style="height: 100vh; background: #ffe6e6; text-align: center; padding-top: 120px;">
+        <h2>Classes Section</h2>
+    </section>
+
+
+
+
+ 
+<footer class="footer" id="footer">
+    <div class="footer-container">
+
+         
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="0">
+            <div class="footer-logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-fire"></i> Zen<span>Fit</span>
+                </a>
+            </div>
+            <p class="footer-desc">
+                ZenFit empowers your mind, body, and soul through expert-led yoga and high-intensity fitness classes. Join our community to achieve your ultimate wellness goals.
+            </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+         
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+            <h4>Explore</h4>
+            <ul class="footer-links">
+                <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#classes"><i class="fas fa-chevron-right"></i> Classes</a></li>
+                <li><a href="#membership"><i class="fas fa-chevron-right"></i> Membership</a></li>
+                <li><a href="#trainers"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            </ul>
+        </div>
+
+         
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+            <h4>Our Programs</h4>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Ashtanga Yoga</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Power Lifting</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> HIIT Workouts</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Guided Meditation</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Nutrition Plans</a></li>
+            </ul>
+        </div>
+
+         
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+            <h4>Contact Us</h4>
+            <ul class="footer-contact">
+                <li><i class="fas fa-envelope"></i> hello@zenfitstudio.com</li>
+                <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Avenue, Anna Nagar,<br>Chennai, TN 600040</li>
+                <li><i class="fas fa-clock"></i> Mon – Sun: 5:00 AM – 9:00 PM<br>24/7 Access for VIP Members</li>
+            </ul>
+        </div>
+
+    </div>
+
+     
+    <div class="footer-bottom">
+        <p>&copy; 2026 ZenFit Studio. All rights reserved. Shape your body, calm your mind.</p>
+        <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Health Guidelines</a>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+     
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+ 
+    AOS.init({
+        duration: 800,       // Animation duration
+        easing: 'ease-in-out', // Smooth animation
+        once: true,          // Animate only once when scrolling down
+        offset: 100          // Start animation 100px before reaching the element
+    });
+</script>
+</body>
+</html>
