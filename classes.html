@@ -1,134 +1,1347 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Yoga and Fitness</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-     
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="common.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly - Yoga and Fitness</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="classes.css">
+  <link rel="stylesheet" href="common.css">
 </head>
+
 <body>
 
-    <nav class="navbar" id="navbar">
-        <a href="#" class="logo">
-            <i class="fa-solid fa-fire"></i> Brand<span>Logo</span>
-        </a>
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <img src="./asset/red2logo.webp" alt="logo">
+    </a>
 
-        <div class="nav-container" id="nav-container">
-            <ul class="nav-links">
-                <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a></li>
-                <li><a href="classes.html" class="nav-item active"><i class="fa-solid fa-spa"></i> Classes</a></li>
-                <li><a href="membership.html" class="nav-item"><i class="fa-solid fa-id-card"></i> Membership</a></li>
-                <li><a href="blog.html" class="nav-item"><i class="fa-solid fa-pen-to-square"></i> Blog</a></li>
-                <li><a href="contact.html" class="nav-item"><i class="fa-solid fa-phone"></i> Contact</a></li>
-            </ul>
+    <div class="nav-container" id="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="classes.html" class="nav-item active"><i class="fa-solid fa-spa"></i> Classes</a></li>
+        <li><a href="membership.html" class="nav-item"><i class="fa-solid fa-id-card"></i> Membership</a></li>
+        <li><a href="blog.html" class="nav-item"><i class="fa-solid fa-pen-to-square"></i> Blog</a></li>
+        <li><a href="contact.html" class="nav-item"><i class="fa-solid fa-phone"></i> Contact</a></li>
+      </ul>
 
-            <div class="nav-buttons">
-                <a href="login.html" class="btn-login">Login</a>
-                <a href="register.html" class="btn-start">Get Started</a>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="register.html" class="btn-start">Get Started</a>
+      </div>
+    </div>
+
+    <div class="hamburger">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <section id="classes-hero" class="hero-section">
+     
+    <div class="hero-bg-image"></div>
+    <div class="hero-gradient-overlay"></div>
+
+    <div class="hero-content-wrapper">
+       
+      <div class="hero-left scroll-animate fade-right">
+        <img src="./asset/k1.webp"
+          alt="Yoga Class" class="hero-main-img">
+      </div>
+
+       
+      <div class="hero-right glass-panel scroll-animate fade-left">
+
+         
+        <div class="breadcrumb-card">
+          <a href="index.html" class="home-link">Home</a>
+          <span class="divider">»</span>
+          <span class="current-page">Classes</span>
+        </div>
+
+         
+        <h1 class="hero-title">Elevate Your Fitness Journey</h1>
+        <p class="hero-description">
+          Experience a transformative journey with our premium classes. Join our expert instructors in a high-intensity
+          session designed to push your limits and find your balance.
+        </p>
+
+         
+        <div class="hero-cta-group">
+          <a href="404page.html" class="btn btn-primary">Book a Class</a>
+          <a href="404page.html" class="btn btn-secondary">View Schedule</a>
+        </div>
+      </div>
+    </div>
+
+     
+    <div class="wave-divider">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+  </section>
+
+
+  <section id="class-categories" class="bento-section">
+    <div class="bento-container">
+
+      <div class="bento-header scroll-animate fade-up">
+        <h2>Explore Our Offerings</h2>
+        <p>Discover the perfect balance of mind, body, and spirit with our carefully curated fitness and yoga categories
+          designed for all levels.</p>
+      </div>
+
+      <div class="bento-grid">
+
+        <div class="bento-card glass-card bento-large scroll-animate fade-up">
+          <div class="card-icon floating-icon">
+            <i class="fa-solid fa-om"></i>
+          </div>
+          <div class="card-content">
+            <h3>Hatha Yoga</h3>
+            <p>Immerse yourself in the foundational practice of Hatha Yoga. This comprehensive class focuses on
+              mastering classic postures, deliberate breathing techniques, and physical alignment. Perfect for beginners
+              and seasoned practitioners alike, Hatha helps build core strength, enhances flexibility, and establishes a
+              deep, calming mind-body connection. Take the time to slow down, hold poses longer, and truly feel every
+              stretch.</p>
+            <a href="404page.html" class="explore-link">Explore Hatha <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="bento-card glass-card bento-medium scroll-animate fade-up" style="transition-delay: 0.1s;">
+          <div class="card-icon floating-icon">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <div class="card-content">
+            <h3>Power Yoga</h3>
+            <p>Turn up the heat with our high-intensity Power Yoga. Designed to build serious stamina, muscle tone, and
+              endurance. Expect a fast-paced, challenging workout that leaves you sweating and energized.</p>
+            <a href="404page.html" class="explore-link">Explore Power <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="bento-card glass-card bento-small scroll-animate fade-up" style="transition-delay: 0.2s;">
+          <div class="card-icon floating-icon">
+            <i class="fa-solid fa-water"></i>
+          </div>
+          <div class="card-content">
+            <h3>Vinyasa Flow</h3>
+            <p>A dynamic, fluid practice where every movement is seamlessly synchronized with your breath. Experience
+              continuous flow.</p>
+          </div>
+        </div>
+
+        <div class="bento-card glass-card bento-small scroll-animate fade-up" style="transition-delay: 0.3s;">
+          <div class="card-icon floating-icon">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="card-content">
+            <h3>Meditation</h3>
+            <p>Find your inner zen. Cultivate mindfulness, reduce stress, and achieve total mental clarity through
+              guided stillness.</p>
+          </div>
+        </div>
+
+        <div class="bento-card glass-card bento-medium scroll-animate fade-up" style="transition-delay: 0.4s;">
+          <div class="card-icon floating-icon">
+            <i class="fa-solid fa-dumbbell"></i>
+          </div>
+          <div class="card-content">
+            <h3>Pilates</h3>
+            <p>Focus on controlled, precise movements to develop a strong core, improve posture, and enhance overall
+              body mechanics. A perfect complement to your yoga journey.</p>
+            <a href="404page.html" class="explore-link">Explore Pilates <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="bento-card glass-card bento-medium scroll-animate fade-up" style="transition-delay: 0.5s;">
+          <div class="card-icon floating-icon">
+            <i class="fa-solid fa-sun"></i>
+          </div>
+          <div class="card-content">
+            <h3>Sunrise Yoga</h3>
+            <p>Greet the day with revitalizing stretches and sun salutations. Awaken your senses, boost your metabolism,
+              and set a positive, vibrant intention for the day ahead.</p>
+            <a href="404page.html" class="explore-link">Explore Sunrise <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="featured-class" class="featured-section">
+    <div class="featured-container">
+
+      <div class="section-title scroll-animate fade-up">
+        <h2>Class in the Spotlight</h2>
+        <p>Discover the session everyone is talking about this month.</p>
+      </div>
+
+      <div class="spotlight-wrapper">
+
+        <div class="spotlight-image-col scroll-animate fade-right">
+          <div class="glow-border">
+            <div class="image-inner">
+              <img src="./asset/p21.webp"
+                alt="Advanced Vinyasa Core Flow">
             </div>
+          </div>
+          <div class="floating-badge">
+            <i class="fa-solid fa-star"></i> Most Popular
+          </div>
         </div>
 
-        <div class="hamburger">
-            <i class="fa-solid fa-bars"></i>
+        <div class="spotlight-content-col scroll-animate fade-left">
+          <h3 class="class-title">Advanced Vinyasa Core & Flow</h3>
+
+
+
+          <div class="class-metrics">
+            <div class="metric-item">
+              <i class="fa-regular fa-clock"></i>
+              <div>
+                <span class="metric-label">Duration</span>
+                <span class="metric-value">75 Mins</span>
+              </div>
+            </div>
+            <div class="metric-item">
+              <i class="fa-solid fa-layer-group"></i>
+              <div>
+                <span class="metric-label">Difficulty</span>
+                <span class="metric-value">Advanced</span>
+              </div>
+            </div>
+            <div class="metric-item">
+              <i class="fa-solid fa-fire-flame-curved"></i>
+              <div>
+                <span class="metric-label">Calories Burned</span>
+                <span class="metric-value">500 - 650 kcal</span>
+              </div>
+            </div>
+          </div>
+
+          <hr class="divider-line">
+
+          <div class="trainer-info">
+            <img src="./asset/p29.webp"
+              alt="Trainer Sarah" class="trainer-avatar">
+            <div class="trainer-details">
+              <h4>Master Instructor Sarah</h4>
+              <p>15+ Years Experience • Specializes in Dynamic Alignment & Breath-synchronized movement.</p>
+            </div>
+          </div>
+
+          <div class="cta-wrapper">
+            <a href="404page.html" class="btn-join-now">
+              Join This Class <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
         </div>
-    </nav>
+      </div>
 
-    <section id="home" style="height: 100vh; padding-top: 120px; text-align: center;">
-        <h2>Scroll down to see navbar scroll animation!</h2>
-    </section>
-    <section id="classes" style="height: 100vh; background: #ffe6e6; text-align: center; padding-top: 120px;">
-        <h2>Classes Section</h2>
-    </section>
+    </div>
+  </section>
 
 
 
 
- 
-<footer class="footer" id="footer">
+
+  <section id="instructors" class="instructors-section">
+    <div class="instructors-container">
+
+       
+      <div class="section-title scroll-animate fade-up">
+        <h2>Meet Your Instructors</h2>
+        <p>Train with industry-leading experts dedicated to guiding your fitness and wellness journey.</p>
+      </div>
+
+       
+      <div class="trainers-grid">
+
+         
+        <div class="trainer-card scroll-animate fade-up" style="transition-delay: 0.1s;">
+          <div class="trainer-img-wrapper">
+            <img src="./asset/k2.webp"
+              alt="Sarah - Master Yogi" class="trainer-img">
+             
+            <div class="rating-badge">
+              <i class="fa-solid fa-star"></i> 4.9 (120+ Reviews)
+            </div>
+          </div>
+
+          <div class="trainer-content">
+            <h3 class="trainer-name">Sarah Jenkins</h3>
+            <p class="trainer-specialty">Master Yoga Instructor</p>
+
+            <div class="experience-tag">
+              <i class="fa-solid fa-award"></i> 15+ Years Experience
+            </div>
+
+            <p class="trainer-bio">
+              Sarah specializes in Advanced Vinyasa and Hatha Yoga. Her philosophy centers around blending dynamic
+              physical movement with deep, mindful breathwork.
+            </p>
+
+             
+            <div class="trainer-socials">
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="trainer-card scroll-animate fade-up" style="transition-delay: 0.2s;">
+          <div class="trainer-img-wrapper">
+            <img src="./asset/k3.webp"
+              alt="David - HIIT Coach" class="trainer-img">
+            <div class="rating-badge">
+              <i class="fa-solid fa-star"></i> 4.8 (95+ Reviews)
+            </div>
+          </div>
+
+          <div class="trainer-content">
+            <h3 class="trainer-name">David Carter</h3>
+            <p class="trainer-specialty">HIIT & Strength Coach</p>
+
+            <div class="experience-tag">
+              <i class="fa-solid fa-award"></i> 10+ Years Experience
+            </div>
+
+            <p class="trainer-bio">
+              Known for his explosive energy and motivational training style, David transforms everyday fitness routines
+              into high-performance athletic sessions.
+            </p>
+
+            <div class="trainer-socials">
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="trainer-card scroll-animate fade-up" style="transition-delay: 0.3s;">
+          <div class="trainer-img-wrapper">
+            <img src="./asset/p12.webp"
+              alt="Elena - Pilates Expert" class="trainer-img">
+            <div class="rating-badge">
+              <i class="fa-solid fa-star"></i> 5.0 (150+ Reviews)
+            </div>
+          </div>
+
+          <div class="trainer-content">
+            <h3 class="trainer-name">Elena Rodriguez</h3>
+            <p class="trainer-specialty">Pilates & Core Specialist</p>
+
+            <div class="experience-tag">
+              <i class="fa-solid fa-award"></i> 12+ Years Experience
+            </div>
+
+            <p class="trainer-bio">
+              Elena brings a clinical yet highly engaging approach to Pilates. With a background in physical therapy,
+              her sessions prioritize core stability, postural correction.
+            </p>
+
+            <div class="trainer-socials">
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+              <a href="404page.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="404page.html" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="class-levels" class="levels-section">
+    <div class="levels-container">
+
+       
+      <div class="section-title scroll-animate fade-up">
+        <h2>Your Fitness Journey</h2>
+        <p>Progress at your own pace. Choose the level that perfectly matches your current experience and future goals.
+        </p>
+      </div>
+
+       
+      <div class="timeline-wrapper">
+
+         
+        <div class="timeline-line"></div>
+
+         
+        <div class="timeline-item left scroll-animate fade-right">
+           
+          <div class="timeline-dot glow-pulse">🌱</div>
+
+           
+          <div class="timeline-content glass-card">
+            <h3 class="level-title">Beginner Foundation</h3>
+            <p class="level-desc">
+              Perfect for those just starting out. This foundational phase focuses on learning basic postures,
+              understanding breath control, and building a safe, injury-free routine. We prioritize your comfort and
+              confidence as you take your first steps into wellness.
+            </p>
+            <div class="level-meta">
+              <div class="meta-box">
+                <span class="meta-label">Recommended Duration</span>
+                <span class="meta-value">1 - 3 Months</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Key Benefits</span>
+                <span class="meta-value">Flexibility, Core Stability, Stress Relief</span>
+              </div>
+            </div>
+            <a href="404page.htmljoin" class="btn-level">Start Beginner Journey</a>
+          </div>
+        </div>
+
+         
+        <div class="timeline-item right scroll-animate fade-left">
+          <div class="timeline-dot glow-pulse">🌿</div>
+
+          <div class="timeline-content glass-card">
+            <h3 class="level-title">Intermediate Progression</h3>
+            <p class="level-desc">
+              Ready to turn up the heat? Once you've mastered the basics, this level introduces complex flows, longer
+              holds, and cardiovascular intensity. Designed to challenge your muscles and elevate your heart rate,
+              bridging the gap between basic fitness and peak athleticism.
+            </p>
+            <div class="level-meta">
+              <div class="meta-box">
+                <span class="meta-label">Recommended Duration</span>
+                <span class="meta-value">3 - 6 Months</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Key Benefits</span>
+                <span class="meta-value">Muscle Toning, Endurance, Balance</span>
+              </div>
+            </div>
+            <a href="404page.html" class="btn-level">Join Intermediate</a>
+          </div>
+        </div>
+
+         
+        <div class="timeline-item left scroll-animate fade-right">
+          <div class="timeline-dot glow-pulse">🌳</div>
+
+          <div class="timeline-content glass-card">
+            <h3 class="level-title">Advanced Mastery</h3>
+            <p class="level-desc">
+              For the dedicated practitioner. This peak level demands extreme discipline, featuring complex inversions,
+              high-intensity functional training, and deep mental focus. Push past your physical boundaries and unlock
+              the ultimate mind-body connection.
+            </p>
+            <div class="level-meta">
+              <div class="meta-box">
+                <span class="meta-label">Recommended Duration</span>
+                <span class="meta-value">6+ Months (Ongoing)</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Key Benefits</span>
+                <span class="meta-value">Peak Power, Agility, Mental Resilience</span>
+              </div>
+            </div>
+            <a href="404page.html" class="btn-level">Master Your Craft</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="experience-gallery" class="gallery-alt-section">
+    <div class="gallery-container">
+
+       
+      <div class="section-title scroll-animate fade-up">
+        <h2>Studio Experience</h2>
+        <p>Immerse yourself in our world-class spaces. Click to explore.</p>
+      </div>
+
+       
+      <div class="expanding-wrapper scroll-animate fade-up" style="transition-delay: 0.2s;">
+
+         
+        <div class="panel active"
+          style="background-image: url('./asset/p9.webp');">
+          <div class="panel-overlay"></div>
+          <div class="panel-content">
+            <div class="icon-box"><i class="fa-solid fa-om"></i></div>
+            <div class="text-box">
+              <h3>Yoga Hall</h3>
+              <p>Spacious, naturally lit halls designed for total mental clarity. Equipped with premium eco-friendly
+                mats, climate control, and calming aromatherapy to ensure your practice is comfortable, focused, and
+                deeply rejuvenating every single time.</p>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="panel"
+          style="background-image: url('./asset/k5.webp');">
+          <div class="panel-overlay"></div>
+          <div class="panel-content">
+            <div class="icon-box"><i class="fa-solid fa-dumbbell"></i></div>
+            <div class="text-box">
+              <h3>Fitness Studio</h3>
+              <p>High-end equipment for intense strength and conditioning. Our facility features Olympic-grade weights,
+                advanced cardio machines, and dedicated functional training zones designed to push your physical
+                boundaries and build lean muscle.</p>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="panel"
+          style="background-image: url('./asset/p11.webp');">
+          <div class="panel-overlay"></div>
+          <div class="panel-content">
+            <div class="icon-box"><i class="fa-solid fa-spa"></i></div>
+            <div class="text-box">
+              <h3>Meditation Room</h3>
+              <p>A soundproof sanctuary to find your inner peace. Featuring ambient mood lighting, ergonomic floor
+                cushions, and guided audio setups, this room provides the perfect isolated environment to escape daily
+                stress and reconnect with yourself.</p>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="panel"
+          style="background-image: url('./asset/k4.webp');">
+          <div class="panel-overlay"></div>
+          <div class="panel-content">
+            <div class="icon-box"><i class="fa-solid fa-users"></i></div>
+            <div class="text-box">
+              <h3>Group Sessions</h3>
+              <p>Feel the collective energy and grow with the community. Engage in dynamic, high-energy workouts led by
+                expert instructors, where peer motivation and a supportive atmosphere help you achieve your fitness
+                goals much faster.</p>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="panel"
+          style="background-image: url('./asset/p16.webp');">
+          <div class="panel-overlay"></div>
+          <div class="panel-content">
+            <div class="icon-box"><i class="fa-solid fa-sun"></i></div>
+            <div class="text-box">
+              <h3>Outdoor Yoga</h3>
+              <p>Connect with nature during our sunrise and sunset flows. Breathe in fresh air on our lush green lawns,
+                perfectly situated to capture the golden hour light, enhancing your spiritual connection and overall
+                well-being.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="success-stories" class="testimonial-section">
+     
+    <div class="testimonial-bg"></div>
+
+    <div class="testimonial-container">
+
+       
+      <div class="section-title scroll-animate fade-up">
+        <h2>Success Stories</h2>
+        <p>Hear from our members who have transformed their lives.</p>
+      </div>
+
+       
+      <div class="marquee-wrapper scroll-animate fade-up" style="transition-delay: 0.2s;">
+
+         
+        <div class="marquee-track" id="marquee-track">
+
+           
+          <div class="testimonial-card glass-card">
+            <div class="card-header">
+              <img src="./asset/c5.webp"
+                alt="Priya" class="member-photo">
+              <div class="member-info">
+                <h4>Priya Sharma</h4>
+                <span>SUNRISE YOGA</span>
+              </div>
+            </div>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Joining the Sunrise Yoga class was the best decision I've made. The glassmorphism
+              studio vibe and the expert guidance helped me find my inner peace."</p>
+          </div>
+
+           
+          <div class="testimonial-card glass-card">
+            <div class="card-header">
+              <img src="./asset/i7.webp"
+                alt="Vikram" class="member-photo">
+              <div class="member-info">
+                <h4>Vikram Singh</h4>
+                <span>PILATES CORE</span>
+              </div>
+            </div>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"I suffered from lower back pain for years. The targeted Pilates sessions here
+              completely fixed my posture and strengthened my core. Truly life-changing!"</p>
+          </div>
+
+           
+          <div class="testimonial-card glass-card">
+            <div class="card-header">
+              <img src="./asset/k8.webp"
+                alt="Kavya" class="member-photo">
+              <div class="member-info">
+                <h4>Kavya Menon</h4>
+                <span>MEDITATION</span>
+              </div>
+            </div>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </div>
+            <p class="review-text">"The meditation room is a sanctuary. As a corporate employee, this place gives me the
+              exact mental detox I need every weekend."</p>
+          </div>
+
+           
+          <div class="testimonial-card glass-card">
+            <div class="card-header">
+              <img src="./asset/k7.webp"
+                alt="Rahul" class="member-photo">
+              <div class="member-info">
+                <h4>Rahul Verma</h4>
+                <span>HIIT CARDIO</span>
+              </div>
+            </div>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <p class="review-text">"The energy here is unmatched! The trainers push you to your absolute limits. I've
+              lost 10kg in 3 months and gained so much stamina."</p>
+          </div>
+
+           
+          <div class="testimonial-card glass-card">
+            <div class="card-header">
+              <img src="./asset/b4.webp"
+                alt="Anita" class="member-photo">
+              <div class="member-info">
+                <h4>Anita Desai</h4>
+                <span>ADVANCED VINYASA</span>
+              </div>
+            </div>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"An incredibly premium experience. The instructors pay attention to every detail of
+              your posture. My flexibility has improved drastically since I joined."</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="book-class" class="booking-section">
+    <div class="booking-bg"></div>
+
+    <div class="booking-container">
+
+      <div class="section-title scroll-animate fade-up">
+        <h2>Book Your Class</h2>
+        <p>Reserve your spot today and take the first step towards a healthier you.</p>
+      </div>
+
+      <div class="booking-wrapper">
+
+         
+        <div class="booking-form-col glass-card scroll-animate fade-right">
+
+           
+          <form id="premiumBookingForm" class="booking-form" novalidate>
+            <h3 class="form-title">Reserve Your Spot</h3>
+
+             
+            <div class="input-group">
+              <input type="text" id="fullName" class="floating-input" placeholder=" ">
+              <label for="fullName" class="floating-label">Full Name</label>
+              <span class="error-msg">Please enter your name.</span>
+            </div>
+
+             
+            <div class="input-row">
+              <div class="input-group">
+                <input type="email" id="email" class="floating-input" placeholder=" ">
+                <label for="email" class="floating-label">Email Address</label>
+                <span class="error-msg">Please enter a valid email.</span>
+              </div>
+              <div class="input-group">
+                <input type="tel" id="phone" class="floating-input" placeholder=" " maxlength="15">
+                <label for="phone" class="floating-label">Phone Number</label>
+                <span class="error-msg">Please enter your phone number.</span>
+              </div>
+            </div>
+
+             
+            <div class="input-row">
+              <div class="input-group">
+                <select id="classType" class="floating-select">
+                  <option value="" disabled selected hidden></option>
+                  <option value="yoga">Sunrise Yoga</option>
+                  <option value="pilates">Pilates Core</option>
+                  <option value="hiit">HIIT Cardio</option>
+                  <option value="meditation">Meditation</option>
+                </select>
+                <label for="classType" class="select-label">Select Class</label>
+                <span class="error-msg">Please select a class.</span>
+              </div>
+              <div class="input-group">
+                <select id="prefTime" class="floating-select">
+                  <option value="" disabled selected hidden></option>
+                  <option value="morning">Morning (6 AM - 9 AM)</option>
+                  <option value="afternoon">Afternoon (12 PM - 3 PM)</option>
+                  <option value="evening">Evening (5 PM - 8 PM)</option>
+                </select>
+                <label for="prefTime" class="select-label">Preferred Time</label>
+                <span class="error-msg">Please select a time.</span>
+              </div>
+            </div>
+
+             
+            <div class="input-group">
+              <select id="trainerPref" class="floating-select">
+                <option value="" disabled selected hidden></option>
+                <option value="any">Any Available Trainer</option>
+                <option value="sarah">Sarah Jenkins</option>
+                <option value="david">David Carter</option>
+                <option value="elena">Elena Rodriguez</option>
+              </select>
+              <label for="trainerPref" class="select-label">Trainer Preference</label>
+              <span class="error-msg">Please select a trainer.</span>
+            </div>
+
+             
+            <button type="submit" class="btn-gradient" id="submitBtn">
+              <span>Confirm Booking</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+
+           
+          <div id="successMessage" class="success-box hidden">
+            <div class="success-icon">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3>Booking Confirmed!</h3>
+            <p>Thank you for choosing us. We have sent the class details to your email.</p>
+            <button type="button" class="btn-outline" id="bookAnotherBtn">Book Another Class</button>
+          </div>
+
+        </div>
+
+         
+        <div class="booking-info-col scroll-animate fade-left">
+          <div class="info-widget slots-widget">
+            <h4><i class="fa-solid fa-fire"></i> Filling Fast Today</h4>
+            <ul class="slots-list">
+              <li><span>Sunrise Yoga</span> <span class="badge warning">3 Spots Left</span></li>
+              <li><span>Pilates Core</span> <span class="badge success">Available</span></li>
+              <li><span>HIIT Cardio</span> <span class="badge danger">Waitlist</span></li>
+            </ul>
+          </div>
+          <div class="info-widget">
+            <h4><i class="fa-regular fa-clock"></i> Studio Timings</h4>
+            <ul class="timing-list">
+              <li><span>Mon - Fri</span> <span>05:30 AM - 09:00 PM</span></li>
+              <li><span>Saturday</span> <span>06:00 AM - 07:00 PM</span></li>
+              <li><span>Sunday</span> <span>07:00 AM - 01:00 PM</span></li>
+            </ul>
+          </div>
+          <div class="info-widget contact-widget">
+            <h4><i class="fa-solid fa-headset"></i> Need Help?</h4>
+            <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fa-solid fa-envelope"></i> hello@yogastudio.com</p>
+            <p><i class="fa-solid fa-location-dot"></i> 123 Wellness Avenue, NY</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="premium-cta" class="cta-section">
+
+     
+    <div class="aurora-bg"></div>
+    <div class="mouse-spotlight" id="cta-spotlight"></div>
+
+     
+    <div class="floating-elements">
+      <i class="fa-solid fa-leaf float-icon leaf-1"></i>
+      <i class="fa-brands fa-pagelines float-icon leaf-2"></i>
+      <i class="fa-solid fa-spa float-icon lotus-1"></i>
+      <i class="fa-solid fa-om float-icon om-1"></i>
+      <div class="particle p-1"></div>
+      <div class="particle p-2"></div>
+      <div class="particle p-3"></div>
+      <div class="particle p-4"></div>
+    </div>
+
+     
+    <div class="wave-shape top-wave">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+
+    <div class="cta-container">
+
+       
+      <div class="cta-glass-card scroll-animate fade-up">
+        <h2 class="cta-heading">Find Your Perfect Class & Start Your Wellness Journey Today.</h2>
+        <p class="cta-description">
+          Choose the class that matches your goals and experience level. Our certified instructors are here to guide you
+          every step of the way towards a healthier, happier you.
+        </p>
+
+         
+        <div class="cta-btn-group">
+          <a href="404page.html" class="btn-glow primary-glow">
+            <span class="btn-icon">🧘</span> Book a Free Trial
+          </a>
+          <a href="404page.html" class="btn-glow secondary-glow">
+            <span class="btn-icon">💚</span> View Membership Plans
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+     
+    <div class="wave-shape bottom-wave">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+  </section>
+
+
+
+  <footer class="footer" id="footer">
     <div class="footer-container">
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="0">
-            <div class="footer-logo">
-                <a href="index.html">
-                    <i class="fa-solid fa-fire"></i> Zen<span>Fit</span>
-                </a>
-            </div>
-            <p class="footer-desc">
-                ZenFit empowers your mind, body, and soul through expert-led yoga and high-intensity fitness classes. Join our community to achieve your ultimate wellness goals.
-            </p>
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
-            <h4>Explore</h4>
-            <ul class="footer-links">
-                <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
-                <li><a href="#classes"><i class="fas fa-chevron-right"></i> Classes</a></li>
-                <li><a href="#membership"><i class="fas fa-chevron-right"></i> Membership</a></li>
-                <li><a href="#trainers"><i class="fas fa-chevron-right"></i> Blog</a></li>
-                <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
-            </ul>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="0">
+        <div class="footer-logo">
+          <a href="index.html" class="logo">
+            <img src="./asset/red2logo.webp" alt="logo">
+          </a>
         </div>
+        <p class="footer-desc">
+          ZenFit empowers your mind, body, and soul through expert-led yoga and high-intensity fitness classes. Join our
+          community to achieve your ultimate wellness goals.
+        </p>
+        <div class="social-icons">
+          <a href="404page.html"><i class="fab fa-facebook-f"></i></a>
+          <a href="404page.html"><i class="fab fa-twitter"></i></a>
+          <a href="404page.html"><i class="fab fa-instagram"></i></a>
+          <a href="404page.html"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
-            <h4>Our Programs</h4>
-            <ul class="footer-links">
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Ashtanga Yoga</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Power Lifting</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> HIIT Workouts</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Guided Meditation</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Nutrition Plans</a></li>
-            </ul>
-        </div>
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
-            <h4>Contact Us</h4>
-            <ul class="footer-contact">
-                <li><i class="fas fa-envelope"></i> hello@zenfitstudio.com</li>
-                <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
-                <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Avenue, Anna Nagar,<br>Chennai, TN 600040</li>
-                <li><i class="fas fa-clock"></i> Mon – Sun: 5:00 AM – 9:00 PM<br>24/7 Access for VIP Members</li>
-            </ul>
-        </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="classes.html"><i class="fas fa-chevron-right"></i> Classes</a></li>
+          <li><a href="membership.html"><i class="fas fa-chevron-right"></i> Membership</a></li>
+          <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+        <h4>Our Programs</h4>
+        <ul class="footer-links">
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Ashtanga Yoga</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Power Lifting</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> HIIT Workouts</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Guided Meditation</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Nutrition Plans</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-envelope"></i> hello@zenfitstudio.com</li>
+          <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+          <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Avenue, Anna Nagar,<br>Chennai, TN 600040</li>
+          <li><i class="fas fa-clock"></i> Mon – Sun: 5:00 AM – 9:00 PM<br>24/7 Access for VIP Members</li>
+        </ul>
+      </div>
 
     </div>
 
-     
+
     <div class="footer-bottom">
-        <p>&copy; 2026 ZenFit Studio. All rights reserved. Shape your body, calm your mind.</p>
-        <div class="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
-            <a href="#">Health Guidelines</a>
-        </div>
+      <p>&copy; 2026 ZenFit Studio. All rights reserved. Shape your body, calm your mind.</p>
+      <div class="footer-bottom-links">
+        <a href="404page.html">Privacy Policy</a>
+        <a href="404page.html">Terms of Service</a>
+        <a href="404page.html">Health Guidelines</a>
+      </div>
     </div>
-</footer>
+  </footer>
 
-    <script src="script.js"></script>
-     
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
- 
+  <script src="script.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+
     AOS.init({
-        duration: 800,       // Animation duration
-        easing: 'ease-in-out', // Smooth animation
-        once: true,          // Animate only once when scrolling down
-        offset: 100          // Start animation 100px before reaching the element
+      duration: 800,       
+      easing: 'ease-in-out', 
+      once: true,          
+      offset: 100          
     });
-</script>
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          } else {
+            entry.target.classList.remove('show');
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          } else {
+            entry.target.classList.remove('show');
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
+      });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          } else {
+            entry.target.classList.remove('show');
+          }
+        });
+      }, {
+        threshold: 0.15
+      });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+ 
+ 
+      const currentDay = new Date().getDay();
+
+ 
+      const dayColumns = document.querySelectorAll('.day-column');
+
+      dayColumns.forEach(column => {
+ 
+        const columnDay = parseInt(column.getAttribute('data-day'));
+
+ 
+        if (columnDay === currentDay) {
+          column.classList.add('active');
+
+ 
+          const grid = document.querySelector('.schedule-grid');
+          if (window.innerWidth <= 768) {
+ 
+            setTimeout(() => {
+              grid.scrollTo({
+                left: column.offsetLeft,
+                behavior: 'smooth'
+              });
+            }, 500);
+          }
+        }
+      });
+
+ 
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          } else {
+ 
+            entry.target.classList.remove('show');
+          }
+        });
+      }, {
+        threshold: 0.15
+      });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+ 
+      const panels = document.querySelectorAll('.panel');
+
+      panels.forEach(panel => {
+        panel.addEventListener('click', () => {
+ 
+          removeActiveClasses();
+ 
+          panel.classList.add('active');
+        });
+      });
+
+      function removeActiveClasses() {
+        panels.forEach(panel => {
+          panel.classList.remove('active');
+        });
+      }
+
+ 
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, { threshold: 0.15 });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+ 
+      const marqueeTrack = document.getElementById('marquee-track');
+
+      if (marqueeTrack) {
+ 
+        const trackContent = marqueeTrack.innerHTML;
+ 
+        marqueeTrack.innerHTML = trackContent + trackContent;
+      }
+
+ 
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, { threshold: 0.15 });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+ 
+      const nameInput = document.getElementById('fullName');
+      const phoneInput = document.getElementById('phone');
+
+ 
+      if (nameInput) {
+        nameInput.addEventListener('input', function () {
+ 
+          this.value = this.value.replace(/[0-9]/g, '');
+          removeError(this); 
+        });
+      }
+
+ 
+      if (phoneInput) {
+        phoneInput.addEventListener('input', function () {
+ 
+          this.value = this.value.replace(/[^0-9+\s]/g, '');
+          removeError(this);
+        });
+      }
+
+ 
+      const allInputs = document.querySelectorAll('.floating-input, .floating-select');
+      allInputs.forEach(input => {
+        input.addEventListener('input', function () {
+          removeError(this);
+        });
+        input.addEventListener('change', function () {
+          removeError(this);
+        });
+      });
+
+ 
+      function showError(input, message) {
+        const group = input.closest('.input-group');
+        group.classList.add('error');
+        const errorMsg = group.querySelector('.error-msg');
+        if (errorMsg && message) errorMsg.textContent = message;
+      }
+
+      function removeError(input) {
+        const group = input.closest('.input-group');
+        group.classList.remove('error');
+      }
+
+ 
+      const bookingForm = document.getElementById('premiumBookingForm');
+      const successMessage = document.getElementById('successMessage');
+      const bookAnotherBtn = document.getElementById('bookAnotherBtn');
+      const submitBtn = document.getElementById('submitBtn');
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault(); 
+
+          let isValid = true;
+
+ 
+          if (nameInput.value.trim() === '') {
+            showError(nameInput, "Please enter your full name.");
+            isValid = false;
+          }
+
+ 
+          const emailInput = document.getElementById('email');
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (emailInput.value.trim() === '') {
+            showError(emailInput, "Email address is required.");
+            isValid = false;
+          } else if (!emailRegex.test(emailInput.value.trim())) {
+            showError(emailInput, "Please enter a valid email format.");
+            isValid = false;
+          }
+
+ 
+          if (phoneInput.value.trim() === '' || phoneInput.value.length < 7) {
+            showError(phoneInput, "Valid phone number is required.");
+            isValid = false;
+          }
+
+ 
+          const classType = document.getElementById('classType');
+          if (classType.value === '') {
+            showError(classType, "Please select a class.");
+            isValid = false;
+          }
+
+          const prefTime = document.getElementById('prefTime');
+          if (prefTime.value === '') {
+            showError(prefTime, "Please select preferred time.");
+            isValid = false;
+          }
+
+          const trainerPref = document.getElementById('trainerPref');
+          if (trainerPref.value === '') {
+            showError(trainerPref, "Please select a trainer.");
+            isValid = false;
+          }
+
+ 
+          if (isValid) {
+            const originalBtnText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Processing...';
+            submitBtn.style.opacity = '0.8';
+            submitBtn.disabled = true;
+
+ 
+            setTimeout(() => {
+              window.location.href = '404page.html'
+            }, 1500);
+          }
+        });
+      }
+
+ 
+      if (bookAnotherBtn) {
+        bookAnotherBtn.addEventListener('click', function () {
+          bookingForm.reset();
+
+ 
+          const errorGroups = bookingForm.querySelectorAll('.input-group.error');
+          errorGroups.forEach(group => group.classList.remove('error'));
+
+          successMessage.classList.add('hidden');
+        });
+      }
+
+ 
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, { threshold: 0.15 });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+ 
+      const ctaSection = document.getElementById('premium-cta');
+      const spotlight = document.getElementById('cta-spotlight');
+
+      if (ctaSection && spotlight) {
+        ctaSection.addEventListener('mousemove', function (e) {
+ 
+          const rect = ctaSection.getBoundingClientRect();
+
+ 
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+ 
+          spotlight.style.setProperty('--mouse-x', `${x}px`);
+          spotlight.style.setProperty('--mouse-y', `${y}px`);
+        });
+
+ 
+        ctaSection.addEventListener('mouseleave', function () {
+          spotlight.style.opacity = '0';
+          spotlight.style.transition = 'opacity 0.5s ease';
+        });
+
+        ctaSection.addEventListener('mouseenter', function () {
+          spotlight.style.opacity = '1';
+          spotlight.style.transition = 'none'; 
+        });
+      }
+
+ 
+      const animatedElements = document.querySelectorAll('.scroll-animate');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, { threshold: 0.15 });
+
+      animatedElements.forEach((el) => {
+        observer.observe(el);
+      });
+    });
+
+  </script>
 </body>
+
 </html>

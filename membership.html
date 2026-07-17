@@ -1,134 +1,1146 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Yoga and Fitness</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-     
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="common.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly - Yoga and Fitness</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="membership.css">
+  <link rel="stylesheet" href="common.css">
 </head>
+
 <body>
 
-    <nav class="navbar" id="navbar">
-        <a href="#" class="logo">
-            <i class="fa-solid fa-fire"></i> Brand<span>Logo</span>
-        </a>
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <img src="./asset/red2logo.webp" alt="logo">
+    </a>
 
-        <div class="nav-container" id="nav-container">
-            <ul class="nav-links">
-                <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a></li>
-                <li><a href="classes.html" class="nav-item"><i class="fa-solid fa-spa"></i> Classes</a></li>
-                <li><a href="membership.html" class="nav-item active"><i class="fa-solid fa-id-card"></i> Membership</a></li>
-                <li><a href="blog.html" class="nav-item"><i class="fa-solid fa-pen-to-square"></i> Blog</a></li>
-                <li><a href="contact.html" class="nav-item"><i class="fa-solid fa-phone"></i> Contact</a></li>
-            </ul>
+    <div class="nav-container" id="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="classes.html" class="nav-item"><i class="fa-solid fa-spa"></i> Classes</a></li>
+        <li><a href="membership.html" class="nav-item active"><i class="fa-solid fa-id-card"></i> Membership</a></li>
+        <li><a href="blog.html" class="nav-item"><i class="fa-solid fa-pen-to-square"></i> Blog</a></li>
+        <li><a href="contact.html" class="nav-item"><i class="fa-solid fa-phone"></i> Contact</a></li>
+      </ul>
 
-            <div class="nav-buttons">
-                <a href="login.html" class="btn-login">Login</a>
-                <a href="register.html" class="btn-start">Get Started</a>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="register.html" class="btn-start">Get Started</a>
+      </div>
+    </div>
+
+    <div class="hamburger">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+
+
+  <section class="membership-hero">
+
+
+    <video autoplay loop muted playsinline class="hero-bg-video">
+      <source src="./asset/l1.mp4" type="video/mp4">
+
+      <img src="./asset/p13.webp" alt="Yoga Background">
+    </video>
+
+
+    <div class="aurora-overlay"></div>
+
+
+    <div class="floating-element lotus">🪷</div>
+    <div class="floating-element leaf">🍃</div>
+
+
+    <div class="hero-container">
+
+
+      <div class="hero-content glass-card">
+
+
+        <nav class="breadcrumb">
+          <a href="index.html">Home</a> &raquo; <span>Membership</span>
+        </nav>
+
+        <h1 class="hero-title">Choose the Perfect Membership for Your Wellness Journey</h1>
+        <p class="hero-desc">
+          Unlock your true potential with our exclusive yoga and fitness plans. Find balance, strength, and inner peace
+          in a community that supports your growth.
+        </p>
+        <div class="hero-buttons">
+          <a href="404page.html" class="btn btn-primary">Join Now</a>
+          <a href="404page.html" class="btn btn-primary">Compare Plans</a>
+        </div>
+      </div>
+
+
+      <div class="hero-image-wrapper">
+        <img src="./asset/p13.webp" alt="Yoga Pose" class="hero-side-image">
+      </div>
+
+    </div>
+
+
+    <div class="wave-divider">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,130.85,119.5,193.31,107.57,236.42,99.38,279.16,75.92,321.39,56.44Z"
+          fill="var(--white)"></path>
+      </svg>
+    </div>
+  </section>
+
+
+
+  <section id="membership-plans" class="pricing-section">
+    <div class="pricing-container">
+
+
+      <div class="pricing-header fade-in-scroll">
+        <h2>Select Your Wellness Journey</h2>
+        <p>Transform your mind and body with our tailored membership plans. No hidden fees, just pure fitness.</p>
+
+
+        <div class="billing-toggle">
+          <span class="toggle-label active" id="monthly-label">Monthly</span>
+          <label class="switch">
+            <input type="checkbox" id="billing-checkbox">
+            <span class="slider round"></span>
+          </label>
+          <span class="toggle-label" id="yearly-label">Yearly <span class="discount-badge">Save 20%</span></span>
+        </div>
+      </div>
+
+
+      <div class="pricing-grid">
+
+
+        <div class="pricing-card fade-in-scroll">
+          <div class="card-content">
+            <h3 class="plan-name">Basic</h3>
+            <p class="plan-desc">Perfect for beginners starting their journey.</p>
+            <div class="plan-price">
+              <span class="currency">₹</span>
+              <span class="amount" data-monthly="1499" data-yearly="14390">1499</span>
+              <span class="duration">/mo</span>
             </div>
+            <ul class="feature-list">
+              <li><i class="check-icon">✓</i> Access to Standard Yoga Classes</li>
+              <li><i class="check-icon">✓</i> 3 Days/Week Studio Access</li>
+              <li><i class="check-icon">✓</i> Basic Fitness Equipment Usage</li>
+              <li><i class="check-icon">✓</i> Locker Room & Shower Access</li>
+              <li><i class="check-icon">✓</i> Community Group Invite</li>
+              <li class="disabled"><span>✗</span> 1-on-1 Personal Training</li>
+              <li class="disabled"><span>✗</span> Diet & Nutrition Consultation</li>
+            </ul>
+            <a href="404page.html" class="btn btn-outline btn-full">Start Basic</a>
+          </div>
         </div>
 
-        <div class="hamburger">
-            <i class="fa-solid fa-bars"></i>
+
+        <div class="pricing-card featured fade-in-scroll">
+          <div class="gradient-border"></div>
+          <div class="popular-badge">Most Popular</div>
+          <div class="card-content1">
+            <h3 class="plan-name">Premium</h3>
+            <p class="plan-desc1">Everything you need for a complete transformation.</p>
+            <div class="plan-price1">
+              <span class="currency">₹</span>
+              <span class="amount" data-monthly="2999" data-yearly="28790">2999</span>
+              <span class="duration1">/mo</span>
+            </div>
+            <ul class="feature-list1">
+              <li><i class="check-icon">✓</i> Unlimited Yoga & Fitness Classes</li>
+              <li><i class="check-icon">✓</i> 24/7 Premium Studio Access</li>
+              <li><i class="check-icon">✓</i> Priority Class Booking</li>
+              <li><i class="check-icon">✓</i> 2 Personal Training Sessions/mo</li>
+              <li><i class="check-icon">✓</i> Free Towel & Beverage Service</li>
+              <li><i class="check-icon">✓</i> Diet & Nutrition Consultation</li>
+              <li><i class="check-icon">✓</i> Access to Sauna & Spa</li>
+            </ul>
+            <a href="404page.html" class="btn btn-primary btn-full">Get Premium</a>
+          </div>
         </div>
-    </nav>
-
-    <section id="home" style="height: 100vh; padding-top: 120px; text-align: center;">
-        <h2>Scroll down to see navbar scroll animation!</h2>
-    </section>
-    <section id="classes" style="height: 100vh; background: #ffe6e6; text-align: center; padding-top: 120px;">
-        <h2>Classes Section</h2>
-    </section>
 
 
+        <div class="pricing-card fade-in-scroll">
+          <div class="card-content">
+            <h3 class="plan-name">Elite</h3>
+            <p class="plan-desc">The ultimate VIP experience for fitness enthusiasts.</p>
+            <div class="plan-price">
+              <span class="currency">₹</span>
+              <span class="amount" data-monthly="4999" data-yearly="47990">4999</span>
+              <span class="duration">/mo</span>
+            </div>
+            <ul class="feature-list">
+              <li><i class="check-icon">✓</i> All Premium Features Included</li>
+              <li><i class="check-icon">✓</i> Unlimited Personal Training</li>
+              <li><i class="check-icon">✓</i> VIP Lounge & Workspace Access</li>
+              <li><i class="check-icon">✓</i> Free Exclusive Studio Merchandise</li>
+              <li><i class="check-icon">✓</i> Massage Therapy (2x/month)</li>
+              <li><i class="check-icon">✓</i> 3 Free Guest Passes per Month</li>
+              <li><i class="check-icon">✓</i> Advanced Bio-metric Tracking</li>
+            </ul>
+            <a href="404page.html" class="btn btn-outline btn-full">Join Elite</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
 
 
- 
-<footer class="footer" id="footer">
+  <section id="benefits" class="benefits-section">
+    <div class="benefits-container">
+
+      <div class="benefits-header fade-in-scroll">
+        <h2>Beyond Just a Workout</h2>
+        <p>Discover the exclusive perks of being a member. We provide a holistic approach to your health, ensuring you
+          have everything you need to succeed.</p>
+      </div>
+
+      <div class="bento-grid">
+
+        <div class="bento-card span-2 fade-in-scroll">
+          <div class="bento-icon">🧘‍♀️</div>
+          <h3>Unlimited Yoga Classes</h3>
+          <p>Gain unrestricted access to our diverse range of classes including Vinyasa, Ashtanga, Hatha, and
+            Restorative Yoga. Whether you are an early bird or a night owl, our flexible schedule ensures you never miss
+            a flow. Immerse yourself in our serene studios led by master yogis.</p>
+          <a href="404page.html" class="btn btn-outline bento-btn">Explore Classes</a>
+        </div>
+
+        <div class="bento-card fade-in-scroll" style="transition-delay: 0.1s;">
+          <div class="bento-icon">🥇</div>
+          <h3>Certified Trainers</h3>
+          <p>Work with globally certified fitness and yoga experts who are dedicated to correcting your posture,
+            preventing injuries, and pushing you towards your peak physical potential safely.</p>
+          <a href="404page.html" class="btn btn-outline bento-btn">Meet Trainers</a>
+        </div>
+
+        <div class="bento-card fade-in-scroll" style="transition-delay: 0.2s;">
+          <div class="bento-icon">📋</div>
+          <h3>Personalized Programs</h3>
+          <p>No two bodies are the same. Get tailored workout and flexibility routines designed specifically for your
+            body type, fitness level, and personal wellness goals.</p>
+          <a href="404page.html" class="btn btn-outline bento-btn">View Programs</a>
+        </div>
+
+        <div class="bento-card fade-in-scroll" style="transition-delay: 0.3s;">
+          <div class="bento-icon">✨</div>
+          <h3>Guided Meditation</h3>
+          <p>Mental health is just as important as physical strength. Join our specialized sound bath and guided
+            meditation sessions designed to reduce stress, improve focus, and bring deep inner peace.</p>
+
+          <a href="404page.html" class="btn btn-outline bento-btn">Join Session</a>
+        </div>
+
+        <div class="bento-card fade-in-scroll" style="transition-delay: 0.4s;">
+          <div class="bento-icon">🤝</div>
+          <h3>Community Events</h3>
+          <p>Join a tribe of like-minded individuals. Enjoy exclusive access to monthly retreats, outdoor sunrise yoga,
+            and fitness challenges that keep you motivated.</p>
+          <a href="404page.html" class="btn btn-outline bento-btn">See Events</a>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="member-perks" class="perks-section">
+    <div class="perks-container">
+
+
+      <div class="perks-header fade-in-scroll">
+        <h2>Luxury Member Perks</h2>
+        <p>Elevate your experience with benefits designed exclusively for our premium members. Because your wellness
+          journey deserves nothing but the absolute best.</p>
+      </div>
+
+
+      <div class="perks-grid">
+
+
+        <div class="perks-card fade-in-scroll">
+          <div class="perks-image-wrapper">
+            <img src="./asset/k1.webp" alt="Health Assessment" class="perks-img">
+            <div class="perks-badge">Included</div>
+          </div>
+          <div class="perks-content">
+            <h3>Free Health Assessment</h3>
+            <p>Start your journey right with a comprehensive body composition analysis and a one-on-one consultation
+              with our clinical experts. We help you map out a customized wellness blueprint tailored to your specific
+              goals.</p>
+            <a href="404page.html" class="btn btn-outline btn-sm perks-btn">Book Assessment</a>
+          </div>
+        </div>
+
+
+        <div class="perks-card fade-in-scroll" style="transition-delay: 0.1s;">
+          <div class="perks-image-wrapper">
+            <img src="./asset/p2.webp" alt="Priority Booking" class="perks-img">
+          </div>
+          <div class="perks-content">
+            <h3>Priority Class Booking</h3>
+            <p>Never miss your favorite spot in a crowded class. Enjoy an exclusive 48-hour early booking window for all
+              high-demand classes, specialized sessions, and peak-hour studio time.</p>
+            <a href="404page.html" class="btn btn-outline btn-sm perks-btn">Reserve Spot</a>
+          </div>
+        </div>
+
+
+        <div class="perks-card fade-in-scroll" style="transition-delay: 0.2s;">
+          <div class="perks-image-wrapper">
+            <img src="./asset/p4.webp" alt="Exclusive Workshops" class="perks-img">
+          </div>
+          <div class="perks-content">
+            <h3>Exclusive Workshops</h3>
+            <p>Gain VIP access to specialized monthly masterclasses featuring renowned guest instructors. Dive deep into
+              advanced inversions, ancient sound healing, advanced breathwork (Pranayama), and more.</p>
+            <a href="404page.html" class="btn btn-outline btn-sm perks-btn">View Schedule</a>
+          </div>
+        </div>
+
+
+        <div class="perks-card fade-in-scroll" style="transition-delay: 0.3s;">
+          <div class="perks-image-wrapper">
+            <img src="./asset/p17.webp" alt="Guest Invitations" class="perks-img">
+          </div>
+          <div class="perks-content">
+            <h3>Guest Invitations</h3>
+            <p>Share the transformative gift of wellness. Receive two complimentary VIP guest passes every month,
+              allowing your friends, family, or colleagues to experience our premium facilities alongside you.</p>
+            <a href="404page.html" class="btn btn-outline btn-sm perks-btn">Invite a Friend</a>
+          </div>
+        </div>
+
+
+        <div class="perks-card fade-in-scroll" style="transition-delay: 0.4s;">
+          <div class="perks-image-wrapper">
+            <img src="./asset/k12.webp" alt="Retreat Discounts" class="perks-img">
+            <div class="perks-badge">Save up to 30%</div>
+          </div>
+          <div class="perks-content">
+            <h3>Seasonal Retreat Discounts</h3>
+            <p>Escape the everyday chaos. Unlock members-only early bird pricing and massive discounts on our luxury
+              weekend wellness retreats, international yoga getaways, and holistic detox camps.</p>
+            <a href="404page.html" class="btn btn-outline btn-sm perks-btn">Explore Retreats</a>
+          </div>
+        </div>
+
+
+        <div class="perks-card fade-in-scroll" style="transition-delay: 0.5s;">
+          <div class="perks-image-wrapper">
+            <img src="./asset/p12.webp" alt="Mobile App" class="perks-img">
+          </div>
+          <div class="perks-content">
+            <h3>Mobile App Premium Access</h3>
+            <p>Take your practice anywhere in the world. Get full, unrestricted access to our digital platform,
+              featuring hundreds of on-demand high-definition classes, live streams, and advanced fitness metric
+              tracking.</p>
+            <a href="404page.html" class="btn btn-outline btn-sm perks-btn">Download App</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="journey" class="journey-section">
+    <div class="journey-container">
+
+
+      <div class="journey-header fade-in-scroll">
+        <h2>Your Wellness Journey</h2>
+        <p>Follow these simple steps to transform your life. From selecting a plan to crushing your fitness goals, we
+          are with you every step of the way.</p>
+      </div>
+
+
+      <div class="timeline">
+
+        <div class="timeline-line"></div>
+
+
+        <div class="timeline-item left">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-card glass-card">
+
+            <div class="timeline-content">
+              <h3>Choose a Plan</h3>
+              <p>Explore our tailored membership options. Whether you are a beginner looking for basic yoga or an
+                athlete wanting elite personal training, we have the perfect fit for your lifestyle.</p>
+              <a href="404page.html" class="btn btn-primary btn-sm timeline-btn">View Plans</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item right">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-card glass-card">
+
+            <div class="timeline-content">
+              <h3>Register & Onboard</h3>
+              <p>Experience a seamless registration process. Sign up through our portal, set up your member profile, and
+                get your digital access pass instantly on your smartphone.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm timeline-btn">Sign Up Now</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item left">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-card glass-card">
+
+            <div class="timeline-content">
+              <h3>Meet Your Trainer</h3>
+              <p>Sit down with our certified wellness experts for a free body assessment. We will analyze your current
+                fitness level and build a customized roadmap for your success.</p>
+              <a href="404page.html" class="btn btn-primary btn-sm timeline-btn">Book Consultation</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item right">
+          <div class="timeline-dot">4</div>
+          <div class="timeline-card glass-card">
+
+            <div class="timeline-content">
+              <h3>Attend Classes</h3>
+              <p>Dive into our premium studio environment. Join dynamic HIIT sessions, calming Vinyasa flows, or
+                intensive strength training. Engage with the community and feel the energy.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm timeline-btn">Class Schedule</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item left">
+          <div class="timeline-dot">5</div>
+          <div class="timeline-card glass-card">
+
+            <div class="timeline-content">
+              <h3>Track Progress</h3>
+              <p>Use our exclusive mobile app to log your workouts, track your diet, and monitor vital statistics. Watch
+                your flexibility, stamina, and strength improve week by week.</p>
+              <a href="404page.html" class="btn btn-primary btn-sm timeline-btn">Open Dashboard</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item right">
+          <div class="timeline-dot">6</div>
+          <div class="timeline-card glass-card">
+
+            <div class="timeline-content">
+              <h3>Achieve Your Goals</h3>
+              <p>Hit your personal milestones and celebrate your transformation. Once you reach your target, our
+                trainers will help you set new challenges to keep you growing.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm timeline-btn">Success Stories</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="success-stories" class="stories-section">
+    <div class="stories-container fade-in-scroll">
+
+
+      <div class="stories-header">
+        <h2>Real People, Real Results</h2>
+        <p>Don't just take our word for it. Read the inspiring journeys of our members who transformed their bodies,
+          minds, and lives with our wellness programs.</p>
+      </div>
+
+
+      <div class="slider-wrapper">
+
+        <div class="slider-track" id="testimonial-slider">
+
+
+          <div class="story-card">
+            <div class="story-user">
+              <img src="./asset/c5.webp" alt="Sarah J." class="user-photo">
+              <div class="user-info">
+                <h4>Sarah Jenkins</h4>
+                <span class="badge badge-elite">Elite Member</span>
+              </div>
+            </div>
+            <div class="story-rating">★★★★★</div>
+            <div class="story-transform">
+              <div class="transform-box before">
+                <span>Before</span>
+                <strong>Chronic Back Pain & Stress</strong>
+              </div>
+              <div class="transform-icon">➔</div>
+              <div class="transform-box after">
+                <span>After</span>
+                <strong>Pain-Free & Flexible</strong>
+              </div>
+            </div>
+            <p class="story-text">
+              "Before joining, I was dealing with severe lower back pain and work-related anxiety. The unlimited
+              personal training in the Elite plan changed everything."
+            </p>
+          </div>
+
+
+          <div class="story-card">
+            <div class="story-user">
+              <img src="./asset/f4.webp" alt="Rahul M." class="user-photo">
+              <div class="user-info">
+                <h4>Rahul Menon</h4>
+                <span class="badge badge-premium">Premium Member</span>
+              </div>
+            </div>
+            <div class="story-rating">★★★★★</div>
+            <div class="story-transform">
+              <div class="transform-box before">
+                <span>Before</span>
+                <strong>Overweight & Lethargic (95kg)</strong>
+              </div>
+              <div class="transform-icon">➔</div>
+              <div class="transform-box after">
+                <span>After</span>
+                <strong>Fit, Toned & Energetic (78kg)</strong>
+              </div>
+            </div>
+            <p class="story-text">
+              "I struggled with my weight for years and hated traditional gyms. The Premium membership here gave me
+              access to a perfect mix of high-intensity fitness classes and calming yoga."
+            </p>
+          </div>
+
+
+          <div class="story-card">
+            <div class="story-user">
+              <img src="./asset/b4.webp" alt="Priya K." class="user-photo">
+              <div class="user-info">
+                <h4>Priya Kumar</h4>
+                <span class="badge badge-basic">Basic Member</span>
+              </div>
+            </div>
+            <div class="story-rating">★★★★☆</div>
+            <div class="story-transform">
+              <div class="transform-box before">
+                <span>Before</span>
+                <strong>Insomnia & Low Flexibility</strong>
+              </div>
+              <div class="transform-icon">➔</div>
+              <div class="transform-box after">
+                <span>After</span>
+                <strong>Deep Sleep & High Mobility</strong>
+              </div>
+            </div>
+            <p class="story-text">
+              "I started with the Basic plan just to see if yoga was for me. I used to rely on sleeping pills and felt
+              stiff all the time."
+            </p>
+          </div>
+
+
+          <div class="story-card">
+            <div class="story-user">
+              <img src="./asset/k8.webp" alt="Alex T." class="user-photo">
+              <div class="user-info">
+                <h4>Alex Taylor</h4>
+                <span class="badge badge-elite">Elite Member</span>
+              </div>
+            </div>
+            <div class="story-rating">★★★★★</div>
+            <div class="story-transform">
+              <div class="transform-box before">
+                <span>Before</span>
+                <strong>Post-Surgery Weakness</strong>
+              </div>
+              <div class="transform-icon">➔</div>
+              <div class="transform-box after">
+                <span>After</span>
+                <strong>Full Recovery & Marathon Ready</strong>
+              </div>
+            </div>
+            <p class="story-text">
+              "Recovering from a knee injury was mentally and physically draining. The VIP personal training and massage
+              therapy included in the Elite membership accelerated my rehabilitation."
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prev-btn">❮</button>
+          <button class="slider-btn" id="next-btn">❯</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section id="rewards" class="rewards-section">
+    <div class="rewards-container">
+
+
+      <div class="rewards-header fade-in-scroll">
+        <h2>Wellness Rewards Program</h2>
+        <p>Your dedication deserves to be celebrated. Earn points for every step you take on your wellness journey and
+          unlock exclusive perks, premium gear, and massive discounts.</p>
+      </div>
+
+
+      <div class="progress-wrapper fade-in-scroll">
+        <div class="progress-info">
+          <h3>Your Loyalty Tiers</h3>
+          <p>Climb the ranks from Bronze to Gold and multiply your benefits.</p>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 60%;"></div>
+          <div class="tier-marker bronze active">
+            <span class="tier-icon">🥉</span>
+            <span class="tier-name">Bronze</span>
+          </div>
+          <div class="tier-marker silver active">
+            <span class="tier-icon">🥈</span>
+            <span class="tier-name">Silver</span>
+          </div>
+          <div class="tier-marker gold">
+            <span class="tier-icon">🥇</span>
+            <span class="tier-name">Gold</span>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="rewards-grid">
+
+
+        <div class="earn-points-col fade-in-scroll">
+          <h3 class="col-title">How to Earn Points</h3>
+
+          <div class="reward-card">
+            <div class="reward-icon">📅</div>
+            <div class="reward-content">
+              <h4>Attending Classes</h4>
+              <p>Consistency pays off! Earn 10 points for every standard yoga or fitness session you attend, and 20
+                points for specialized weekend workshops.</p>
+            </div>
+          </div>
+
+          <div class="reward-card">
+            <div class="reward-icon">🔄</div>
+            <div class="reward-content">
+              <h4>Referring Friends</h4>
+              <p>Share the gift of wellness. Receive a massive 500 bonus points the moment a friend or family member
+                signs up using your unique referral code.</p>
+            </div>
+          </div>
+
+          <div class="reward-card">
+            <div class="reward-icon">🎯</div>
+            <div class="reward-content">
+              <h4>Completing Challenges</h4>
+              <p>Push your limits with our monthly fitness and mindfulness challenges. Complete them to unlock surprise
+                point drops and exclusive achievement badges.</p>
+            </div>
+          </div>
+
+          <div class="reward-card">
+            <div class="reward-icon">🔄</div>
+            <div class="reward-content">
+              <h4>Renewing Membership</h4>
+              <p>Loyalty is heavily rewarded. Get an instant 1000 points credited to your account upon your annual or
+                semi-annual membership renewal.</p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="redeem-rewards-col fade-in-scroll" style="transition-delay: 0.2s;">
+          <h3 class="col-title">What You Can Get</h3>
+
+          <div class="reward-card highlight-reward">
+            <div class="reward-icon">🎟️</div>
+            <div class="reward-content">
+              <h4>Free VIP Classes</h4>
+              <p>Redeem your points for exclusive access to VIP masterclasses, sound healing sessions, or grab a free
+                pass to bring a guest along with you.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm reward-btn">Redeem 500 Pts</a>
+            </div>
+          </div>
+
+          <div class="reward-card highlight-reward">
+            <div class="reward-icon">🛍️</div>
+            <div class="reward-content">
+              <h4>Premium Yoga Accessories</h4>
+              <p>Upgrade your practice gear. Trade your points for high-quality, eco-friendly yoga mats, branded studio
+                apparel, blocks, and steel water bottles.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm reward-btn">Redeem 1200 Pts</a>
+            </div>
+          </div>
+
+          <div class="reward-card highlight-reward">
+            <div class="reward-icon">💸</div>
+            <div class="reward-content">
+              <h4>Membership Discounts</h4>
+              <p>Save money on your fitness journey. Apply your hard-earned points directly to your next billing cycle
+                for instant cash discounts on any plan.</p>
+              <a href="404page.html" class="btn btn-primary btn-sm reward-btn">Redeem 2000 Pts</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <section id="community" class="community-section">
+    <div class="community-container">
+
+
+      <div class="community-header fade-in-scroll">
+        <h2>Join Our Vibrant Community</h2>
+        <p>Fitness is better together. Connect, grow, and celebrate your wellness journey with a supportive network of
+          like-minded individuals.</p>
+      </div>
+
+
+      <div class="community-grid">
+
+
+        <div class="comm-card fade-in-scroll">
+          <img src="./asset/p16.webp" alt="Yoga Challenges" class="comm-img">
+          <div class="comm-overlay">
+            <div class="comm-content">
+              <div class="comm-icon">🔥</div>
+              <h3>Yoga Challenges</h3>
+              <p>Push your limits with our monthly 30-day flexibility and strength challenges. Earn badges and rewards
+                as you progress.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm comm-btn">Join Challenge</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="comm-card fade-in-scroll" style="transition-delay: 0.1s;">
+          <img src="./asset/p19.webp" alt="Wellness Events" class="comm-img">
+          <div class="comm-overlay">
+            <div class="comm-content">
+              <div class="comm-icon">🎪</div>
+              <h3>Wellness Events</h3>
+              <p>Participate in our exclusive weekend workshops, nutrition seminars, and outdoor fitness bootcamps
+                designed for holistic growth.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm comm-btn">View Schedule</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="comm-card fade-in-scroll" style="transition-delay: 0.2s;">
+          <img src="./asset/k11.webp" alt="Meditation Circles" class="comm-img">
+          <div class="comm-overlay">
+            <div class="comm-content">
+              <div class="comm-icon">✨</div>
+              <h3>Meditation Circles</h3>
+              <p>Find inner peace and clarity. Join our guided group meditation and sound healing sessions to decompress
+                and align your mind.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm comm-btn">Find Peace</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="comm-card fade-in-scroll" style="transition-delay: 0.3s;">
+          <img src="./asset/p3.webp" alt="Support Groups" class="comm-img">
+          <div class="comm-overlay">
+            <div class="comm-content">
+              <div class="comm-icon">🤝</div>
+              <h3>Support Groups</h3>
+              <p>Share your fitness struggles and healing journeys in a safe space. Connect with members who understand
+                and support your goals.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm comm-btn">Connect Now</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="comm-card fade-in-scroll" style="transition-delay: 0.4s;">
+          <img src="./asset/p18.webp" alt="Member Achievements" class="comm-img">
+          <div class="comm-overlay">
+            <div class="comm-content">
+              <div class="comm-icon">🏆</div>
+              <h3>Member Achievements</h3>
+              <p>We celebrate you! Check out our monthly spotlights featuring incredible weight loss milestones and
+                flexibility breakthroughs.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm comm-btn">See Stories</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="comm-card fade-in-scroll" style="transition-delay: 0.5s;">
+          <img src="./asset/p8.webp" alt="Community Gallery" class="comm-img">
+          <div class="comm-overlay">
+            <div class="comm-content">
+              <div class="comm-icon">📸</div>
+              <h3>Community Gallery</h3>
+              <p>Explore beautiful, candid moments captured during our studio classes, outdoor retreats, and special
+                community gatherings.</p>
+              <a href="404page.html" class="btn btn-outline btn-sm comm-btn">View Gallery</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section id="premium-cta" class="cta-section">
+
+
+    <div class="wave-divider-top">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,130.85,119.5,193.31,107.57,236.42,99.38,279.16,75.92,321.39,56.44Z"
+          fill="var(--white)"></path>
+      </svg>
+    </div>
+
+
+    <div class="aurora-bg"></div>
+    <div class="spotlight" id="cta-spotlight"></div>
+
+
+    <div class="float-icon icon-lotus">🪷</div>
+    <div class="float-icon icon-leaf">🍃</div>
+    <div class="float-icon icon-sparkle">✨</div>
+    <div class="float-icon icon-yoga">🧘‍♀️</div>
+
+
+    <div class="cta-container fade-in-scroll">
+      <div class="cta-glass-panel">
+        <h2>Invest in Your Health,<br>Transform Your Life.</h2>
+        <p>Become a member today and enjoy unlimited access to expert-led classes, premium wellness programs, and a
+          supportive fitness community.</p>
+
+
+        <div class="cta-buttons">
+          <a href="404page.html" class="btn btn-primary glow-btn">💚 Join Membership</a>
+          <a href="404page.html" class="btn btn-outline glow-btn-outline">🧘 Book a Free Trial</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+
+  <footer class="footer" id="footer">
     <div class="footer-container">
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="0">
-            <div class="footer-logo">
-                <a href="index.html">
-                    <i class="fa-solid fa-fire"></i> Zen<span>Fit</span>
-                </a>
-            </div>
-            <p class="footer-desc">
-                ZenFit empowers your mind, body, and soul through expert-led yoga and high-intensity fitness classes. Join our community to achieve your ultimate wellness goals.
-            </p>
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
-            <h4>Explore</h4>
-            <ul class="footer-links">
-                <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
-                <li><a href="#classes"><i class="fas fa-chevron-right"></i> Classes</a></li>
-                <li><a href="#membership"><i class="fas fa-chevron-right"></i> Membership</a></li>
-                <li><a href="#trainers"><i class="fas fa-chevron-right"></i> Blog</a></li>
-                <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
-            </ul>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="0">
+        <div class="footer-logo">
+          <a href="index.html" class="logo">
+            <img src="./asset/red2logo.webp" alt="logo">
+          </a>
         </div>
+        <p class="footer-desc">
+          ZenFit empowers your mind, body, and soul through expert-led yoga and high-intensity fitness classes. Join our
+          community to achieve your ultimate wellness goals.
+        </p>
+        <div class="social-icons">
+          <a href="404page.html"><i class="fab fa-facebook-f"></i></a>
+          <a href="404page.html"><i class="fab fa-twitter"></i></a>
+          <a href="404page.html"><i class="fab fa-instagram"></i></a>
+          <a href="404page.html"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
-            <h4>Our Programs</h4>
-            <ul class="footer-links">
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Ashtanga Yoga</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Power Lifting</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> HIIT Workouts</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Guided Meditation</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Nutrition Plans</a></li>
-            </ul>
-        </div>
 
-         
-        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
-            <h4>Contact Us</h4>
-            <ul class="footer-contact">
-                <li><i class="fas fa-envelope"></i> hello@zenfitstudio.com</li>
-                <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
-                <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Avenue, Anna Nagar,<br>Chennai, TN 600040</li>
-                <li><i class="fas fa-clock"></i> Mon – Sun: 5:00 AM – 9:00 PM<br>24/7 Access for VIP Members</li>
-            </ul>
-        </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="classes.html"><i class="fas fa-chevron-right"></i> Classes</a></li>
+          <li><a href="membership.html"><i class="fas fa-chevron-right"></i> Membership</a></li>
+          <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+        <h4>Our Programs</h4>
+        <ul class="footer-links">
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Ashtanga Yoga</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Power Lifting</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> HIIT Workouts</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Guided Meditation</a></li>
+          <li><a href="404page.html"><i class="fas fa-chevron-right"></i> Nutrition Plans</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-envelope"></i> hello@zenfitstudio.com</li>
+          <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+          <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Avenue, Anna Nagar,<br>Chennai, TN 600040</li>
+          <li><i class="fas fa-clock"></i> Mon – Sun: 5:00 AM – 9:00 PM<br>24/7 Access for VIP Members</li>
+        </ul>
+      </div>
 
     </div>
 
-     
+
     <div class="footer-bottom">
-        <p>&copy; 2026 ZenFit Studio. All rights reserved. Shape your body, calm your mind.</p>
-        <div class="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
-            <a href="#">Health Guidelines</a>
-        </div>
+      <p>&copy; 2026 ZenFit Studio. All rights reserved. Shape your body, calm your mind.</p>
+      <div class="footer-bottom-links">
+        <a href="404page.html">Privacy Policy</a>
+        <a href="404page.html">Terms of Service</a>
+        <a href="404page.html">Health Guidelines</a>
+      </div>
     </div>
-</footer>
+  </footer>
 
-    <script src="script.js"></script>
-     
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
- 
+  <script src="script.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+
     AOS.init({
-        duration: 800,       // Animation duration
-        easing: 'ease-in-out', // Smooth animation
-        once: true,          // Animate only once when scrolling down
-        offset: 100          // Start animation 100px before reaching the element
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true,
+      offset: 100
     });
-</script>
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+
+      const checkbox = document.getElementById('billing-checkbox');
+      const amounts = document.querySelectorAll('.amount');
+      const durationLabels = document.querySelectorAll('.duration');
+      const monthlyLabel = document.getElementById('monthly-label');
+      const yearlyLabel = document.getElementById('yearly-label');
+
+      checkbox.addEventListener('change', function () {
+        if (this.checked) {
+
+          monthlyLabel.classList.remove('active');
+          yearlyLabel.classList.add('active');
+
+          amounts.forEach(amount => {
+            amount.innerText = amount.getAttribute('data-yearly');
+          });
+          durationLabels.forEach(label => {
+            label.innerText = '/yr';
+          });
+        } else {
+
+          yearlyLabel.classList.remove('active');
+          monthlyLabel.classList.add('active');
+
+          amounts.forEach(amount => {
+            amount.innerText = amount.getAttribute('data-monthly');
+          });
+          durationLabels.forEach(label => {
+            label.innerText = '/mo';
+          });
+        }
+      });
+
+
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+      };
+
+      const observer = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      const elementsToAnimate = document.querySelectorAll('.fade-in-scroll');
+      elementsToAnimate.forEach(el => {
+        observer.observe(el);
+      });
+
+    });
+
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+
+      const timelineOptions = {
+        threshold: 0.3,
+        rootMargin: "0px 0px -100px 0px"
+      };
+
+      const timelineObserver = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+
+            entry.target.classList.add('in-view');
+
+            observer.unobserve(entry.target);
+          }
+        });
+      }, timelineOptions);
+
+      const timelineItems = document.querySelectorAll('.timeline-item');
+      timelineItems.forEach(item => {
+        timelineObserver.observe(item);
+      });
+
+    });
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const slider = document.getElementById('testimonial-slider');
+      const prevBtn = document.getElementById('prev-btn');
+      const nextBtn = document.getElementById('next-btn');
+
+      let isDown = false;
+      let startX;
+      let scrollLeft;
+      let autoScrollInterval;
+
+
+      function getScrollAmount() {
+        const card = slider.querySelector('.story-card');
+
+        return card ? card.offsetWidth + 30 : 430;
+      }
+
+
+      function startAutoScroll() {
+        stopAutoScroll();
+        autoScrollInterval = setInterval(() => {
+          if (slider) {
+            if (slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - 10) {
+              slider.scrollTo({ left: 0, behavior: 'smooth' });
+            } else {
+              slider.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
+            }
+          }
+        }, 5000);
+      }
+
+      function stopAutoScroll() {
+        clearInterval(autoScrollInterval);
+      }
+
+
+      nextBtn.addEventListener('click', () => {
+        stopAutoScroll();
+        slider.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
+        startAutoScroll();
+      });
+
+      prevBtn.addEventListener('click', () => {
+        stopAutoScroll();
+        slider.scrollBy({ left: -getScrollAmount(), behavior: 'smooth' });
+        startAutoScroll();
+      });
+
+
+      startAutoScroll();
+
+
+      slider.addEventListener('mouseenter', stopAutoScroll);
+      slider.addEventListener('mouseleave', startAutoScroll);
+
+
+      slider.addEventListener('mousedown', (e) => {
+        isDown = true;
+        slider.style.scrollBehavior = 'auto';
+        startX = e.pageX - slider.offsetLeft;
+        scrollLeft = slider.scrollLeft;
+        stopAutoScroll();
+      });
+
+      slider.addEventListener('mouseleave', () => {
+        isDown = false;
+        slider.style.scrollBehavior = 'smooth';
+      });
+
+      slider.addEventListener('mouseup', () => {
+        isDown = false;
+        slider.style.scrollBehavior = 'smooth';
+        startAutoScroll();
+      });
+
+      slider.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - slider.offsetLeft;
+        const walk = (x - startX) * 2;
+        slider.scrollLeft = scrollLeft - walk;
+      });
+    });
+
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const ctaSection = document.getElementById('premium-cta');
+      const spotlight = document.getElementById('cta-spotlight');
+
+
+      ctaSection.addEventListener('mousemove', function (e) {
+
+        const rect = ctaSection.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+
+        spotlight.style.left = x + 'px';
+        spotlight.style.top = y + 'px';
+      });
+    });
+
+  </script>
 </body>
+
 </html>

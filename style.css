@@ -293,7 +293,7 @@
 }
 
 .programs-section {
-  padding: 100px 5%;
+  padding: 60px 5%;
   background-color: #fafafa;
 }
 
@@ -509,7 +509,7 @@
 }
 
 .why-section {
-  padding: 100px 5%;
+  padding: 60px 5%;
   background-color: var(--bg-light);
   position: relative;
 }
@@ -747,7 +747,7 @@
 }
 
 .trainers-section {
-  padding: 5rem 2rem;
+  padding: 4rem 2rem;
   background-color: var(--white);
   text-align: center;
   overflow: hidden;
@@ -922,7 +922,7 @@
 }
 
 .membership-section {
-  padding: 8rem 0;
+  padding: 4rem 0;
   background: var(--white);
   position: relative;
   overflow: hidden;
@@ -1118,6 +1118,7 @@
   text-decoration: none;
   transition: all 0.3s ease;
   cursor: pointer;
+  border: 2px solid var(--primary-red);
 }
 
 .btn-outline {
@@ -1186,7 +1187,7 @@
 }
 
 .schedule-section {
-  padding: 6rem 2rem;
+  padding: 4rem 2rem;
   background-color: #fafafa;
   position: relative;
   overflow: hidden;
@@ -1418,7 +1419,7 @@
 }
 
 .testimonials-section {
-  padding: 6rem 2rem;
+  padding: 4rem 2rem;
   background: linear-gradient(135deg, #fdeaea 0%, #fafafa 100%);
   text-align: center;
   overflow: hidden;
@@ -1635,7 +1636,7 @@
 }
 
 .gallery-section {
-  padding: 6rem 2rem;
+  padding: 4rem 2rem;
   background-color: var(--white);
   text-align: center;
 }
@@ -1850,7 +1851,7 @@
 }
 
 .events-section {
-  padding: 6rem 2rem;
+  padding: 3rem 2rem;
   background-color: #fafafa;
   text-align: center;
   overflow: hidden;
@@ -2084,7 +2085,7 @@
 
 .cta-section {
   position: relative;
-  padding: 8rem 2rem;
+  padding: 4rem 2rem;
   background: linear-gradient(
     135deg,
     var(--primary-red) 0%,
@@ -2230,14 +2231,15 @@
 }
 
 .btn-outline {
-  background: transparent;
-  color: var(--white);
+  background: #fdfdfd;
+  color: red;
   border: 2px solid var(--white);
 }
 
 .btn-outline:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(245, 9, 9, 0.952);
   transform: translateY(-5px);
+  color: white;
 }
 
 .cta-illustration {

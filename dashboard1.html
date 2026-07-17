@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga & Fitness Studio - Member Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard1.css">
+</head>
+
+<body>
+
+
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+
+    <nav class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <a href="index.html"><img src="./asset/red2logo.webp" class="logo" alt="logo"></a>
+
+            <div class="dashboard-type">Member Dashboard</div>
+        </div>
+
+        <div class="nav-sections">
+
+            <div class="nav-group">
+                <div class="group-title"><i class="fas fa-home"></i> Dashboard</div>
+                <a class="nav-item active" onclick="switchTab('tab-overview', this, 'Overview')">Overview</a>
+                <a class="nav-item" onclick="switchTab('tab-my-schedule', this, 'My Schedule')">My Schedule</a>
+            </div>
+
+
+            <div class="nav-group">
+                <div class="group-title"><i class="fas fa-child"></i> My Activities</div>
+                <a class="nav-item" onclick="switchTab('tab-my-classes', this, 'My Classes')">My Classes</a>
+                <a class="nav-item" onclick="switchTab('tab-progress-tracker', this, 'Progress Tracker')">Progress
+                    Tracker</a>
+            </div>
+
+
+            <div class="nav-group">
+                <div class="group-title"><i class="fas fa-user-circle"></i> Account</div>
+                <a class="nav-item" onclick="switchTab('tab-membership', this, 'Membership')">Membership</a>
+                <a class="nav-item" onclick="switchTab('tab-profile-settings', this, 'Profile Settings')">Profile
+                    Settings</a>
+            </div>
+        </div>
+
+        <div class="bottom-links">
+            <a href="index.html" class="btn-bottom">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            <a href="login.html" class="btn-bottom btn-logout" onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </div>
+    </nav>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="topbar-left">
+                <div class="menu-toggle" onclick="toggleSidebar()"><i class="fas fa-bars"></i></div>
+                <h2 id="dynamic-page-title" class="page-title">Overview</h2>
+            </div>
+
+            <div class="profile-area">
+                <div class="profile-info">
+                    <span class="profile-name" id="userNameDisplay">Member</span>
+                </div>
+                <div class="profile-icon">
+                    <img src="./asset/c5.webp" alt="Profile Image"
+                        style="width: 50px; height: 50px; border-radius: 50%;">
+                </div>
+            </div>
+        </header>
+
+
+        <div class="dashboard-body">
+
+
+            <div id="tab-overview" class="content-tab active-tab">
+
+                <div class="card animate-slide-up">
+                    <h2>Welcome to ZenFit Studio! 🌿</h2>
+                    <p>Namaste, <strong id="fullWelcomeName" class="highlight-name">Member</strong>. Great to see you
+                        again! Here is a detailed overview of your recent fitness journey, upcoming sessions, and
+                        personalized class recommendations.</p>
+                </div>
+
+                <div class="card-grid animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="stat-card">
+                        <i class="fas fa-check-circle stat-icon"></i>
+                        <h3>Classes Attended</h3>
+                        <p class="stat-number">12</p>
+                        <span class="stat-trend positive"><i class="fas fa-arrow-up"></i> 2 this week</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-calendar-day stat-icon"></i>
+                        <h3>Upcoming Classes</h3>
+                        <p class="stat-number">2</p>
+                        <span class="stat-trend neutral">Next: Today, 6 PM</span>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-fire stat-icon"></i>
+                        <h3>Active Streak</h3>
+                        <p class="stat-number">5 <span style="font-size: 16px; color: var(--text-muted);">Days</span>
+                        </p>
+                        <span class="stat-trend positive">Keep it up! 🔥</span>
+                    </div>
+                </div>
+
+                <div class="card animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="section-header">
+                        <h2>Weekly Activity 📊</h2>
+                        <span class="sub-text">Hours Spent</span>
+                    </div>
+                    <div class="css-chart">
+                        <div class="bar-group">
+                            <div class="bar" style="height: 40%;"></div><span>Mon</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 70%;"></div><span>Tue</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 30%;"></div><span>Wed</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar active-bar" style="height: 90%;"></div><span>Thu</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 50%;"></div><span>Fri</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 80%;"></div><span>Sat</span>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height: 20%;"></div><span>Sun</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card animate-slide-up" style="animation-delay: 0.3s;">
+                    <h2>Recommended For You 🧘‍♀️</h2>
+                    <p style="margin-bottom: 20px;">Based on your past activities, check out these sessions to enhance
+                        your flow.</p>
+
+                    <div class="hover-cards-container">
+                        <div class="hover-card" style="background-image: url('./asset/k1.webp');">
+                            <div class="card-title-bottom">Morning Vinyasa</div>
+                            <div class="card-overlay">
+                                <h4>Morning Vinyasa</h4>
+                                <p class="meta-info"><i class="fas fa-clock"></i> 45 Mins | <i class="fas fa-fire"></i>
+                                    200 Cal</p>
+                                <p class="desc">A flowing, dynamic sequence of movements tied to the breath.</p>
+                                <button class="btn-book" onclick="window.location.href='404page.html'">Book Now</button>
+                            </div>
+                        </div>
+
+                        <div class="hover-card" style="background-image: url('./asset/p2.webp');">
+                            <div class="card-title-bottom">Core HIIT</div>
+                            <div class="card-overlay">
+                                <h4>Core HIIT</h4>
+                                <p class="meta-info"><i class="fas fa-clock"></i> 30 Mins | <i class="fas fa-fire"></i>
+                                    350 Cal</p>
+                                <p class="desc">High-intensity interval training focusing on your core strength.</p>
+                                <button class="btn-book" onclick="window.location.href='404page.html'">Book Now</button>
+                            </div>
+                        </div>
+
+                        <div class="hover-card" style="background-image: url('./asset/p13.webp');">
+                            <div class="card-title-bottom">Zen Meditation</div>
+                            <div class="card-overlay">
+                                <h4>Zen Meditation</h4>
+                                <p class="meta-info"><i class="fas fa-clock"></i> 20 Mins | <i class="fas fa-leaf"></i>
+                                    Relax</p>
+                                <p class="desc">Deep relaxation techniques to clear your mind and reduce stress.</p>
+                                <button class="btn-book" onclick="window.location.href='404page.html'">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card animate-slide-up" style="animation-delay: 0.4s;">
+
+                    <div class="achievement-header">
+                        <h2>Your Journey & Achievements 🏆</h2>
+                        <div class="user-level">
+                            <span class="level-badge">Level 4 Yogi</span>
+                            <span class="points">1,250 FitPoints</span>
+                        </div>
+                    </div>
+
+                    <div class="progress-section">
+                        <div class="progress-info">
+                            <strong>Monthly Goal: Attend 20 Classes</strong>
+                            <span>12 / 20</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 60%;"></div>
+                        </div>
+                        <p class="progress-hint">You are doing great! Just 8 more classes to unlock the 'Consistency
+                            Master' badge.</p>
+                    </div>
+
+                    <hr class="section-divider">
+
+                    <h3 class="sub-heading">Your Badges</h3>
+                    <div class="badges-detailed-container">
+
+                        <div class="badge-detailed-card earned">
+                            <div class="badge-icon gold"><i class="fas fa-medal"></i></div>
+                            <div class="badge-text">
+                                <h4>10 Class Milestone</h4>
+                                <p>Successfully completed 10 fitness sessions.</p>
+                                <span class="date-earned">Earned: Oct 12</span>
+                            </div>
+                        </div>
+
+                        <div class="badge-detailed-card earned">
+                            <div class="badge-icon silver"><i class="fas fa-fire-alt"></i></div>
+                            <div class="badge-text">
+                                <h4>3-Day Streak</h4>
+                                <p>Attended classes for 3 consecutive days.</p>
+                                <span class="date-earned">Earned: Oct 15</span>
+                            </div>
+                        </div>
+
+                        <div class="badge-detailed-card locked">
+                            <div class="badge-icon"><i class="fas fa-lock"></i></div>
+                            <div class="badge-text">
+                                <h4>Zen Master</h4>
+                                <p>Attend 50 Yoga classes to unlock.</p>
+                                <div class="mini-progress">
+                                    <div class="mini-fill" style="width: 24%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="badge-detailed-card locked">
+                            <div class="badge-icon"><i class="fas fa-lock"></i></div>
+                            <div class="badge-text">
+                                <h4>Early Bird</h4>
+                                <p>Attend 5 morning classes (before 7 AM).</p>
+                                <div class="mini-progress">
+                                    <div class="mini-fill" style="width: 60%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div id="tab-my-schedule" class="content-tab">
+
+
+                <div class="card animate-slide-up">
+                    <h2>My Schedule 📅</h2>
+                    <p>Plan your week, manage your bookings, and stay on track with your fitness goals. Here is your
+                        complete itinerary.</p>
+                </div>
+
+
+                <div class="highlight-class-card animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="highlight-image" style="background-image: url('./asset/p17.webp');">
+                        <span class="badge-urgent">Up Next</span>
+                    </div>
+                    <div class="highlight-details">
+                        <h3>Vinyasa Flow (Studio A)</h3>
+                        <p class="time-text"><i class="fas fa-clock"></i> Today, 7:00 PM - 8:00 PM</p>
+                        <p class="instructor-text"><i class="fas fa-user-tie"></i> with Master Sarah Jenkins</p>
+                        <p class="desc-text">Get ready to unwind your day with this relaxing yet dynamic flow. Please
+                            bring your own mat.</p>
+                        <div class="highlight-actions">
+                            <button class="btn-primary" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-qrcode"></i> Check-in</button>
+                            <button class="btn-secondary"
+                                onclick="window.location.href='404page.html'">Reschedule</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="schedule-timeline-container animate-slide-up" style="animation-delay: 0.2s;">
+                    <h3 class="section-title">This Week's Itinerary</h3>
+
+
+                    <div class="schedule-day-group">
+                        <h4 class="day-label">Tomorrow, Oct 17</h4>
+                        <div class="schedule-slot-card">
+                            <div class="slot-time">
+                                <span class="time-main">06:30</span>
+                                <span class="time-ampm">AM</span>
+                            </div>
+                            <div class="slot-info">
+                                <h4>Core Strength & Conditioning</h4>
+                                <p>Studio B • 45 Mins • Coach Alex</p>
+                            </div>
+                            <div class="slot-action">
+                                <button class="btn-outline" onclick="window.location.href='404page.html'"><i
+                                        class="fas fa-times"></i> Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="schedule-day-group">
+                        <h4 class="day-label">Friday, Oct 19</h4>
+                        <div class="schedule-slot-card">
+                            <div class="slot-time">
+                                <span class="time-main">05:00</span>
+                                <span class="time-ampm">PM</span>
+                            </div>
+                            <div class="slot-info">
+                                <h4>HIIT Cardio Blast</h4>
+                                <p>Outdoor Turf • 60 Mins • Coach Mike</p>
+                            </div>
+                            <div class="slot-action">
+                                <button class="btn-outline" onclick="window.location.href='404page.html'"><i
+                                        class="fas fa-times"></i> Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="waitlist-card animate-slide-up" style="animation-delay: 0.3s;">
+                    <div class="waitlist-left">
+                        <div class="waitlist-icon-bg">
+                            <i class="fas fa-hourglass-half"></i>
+                        </div>
+                        <div class="waitlist-info">
+                            <h3>Waitlisted Sessions (1)</h3>
+                            <p>Aerial Yoga • Saturday, 10:00 AM</p>
+                        </div>
+                    </div>
+                    <div class="waitlist-right">
+                        <span class="waitlist-status">Position: #2</span>
+                    </div>
+                </div>
+
+
+                <div class="cta-booking-card animate-slide-up" style="animation-delay: 0.4s;">
+                    <div class="cta-content">
+                        <h3>Looking for more action? 🏋️‍♀️</h3>
+                        <p>We have added 5 new slots for Zumba and Pilates this weekend!</p>
+                    </div>
+                    <button class="btn-primary" onclick="window.location.href='404page.html'">
+                        <i class="fas fa-calendar-plus"></i> Browse Classes
+                    </button>
+                </div>
+
+
+                <div class="weekly-glance-card animate-slide-up" style="animation-delay: 0.5s;">
+                    <div class="glance-header">
+                        <h3>Week at a Glance 🗓️</h3>
+                        <button class="btn-text" onclick="window.location.href='404page.html'"><i
+                                class="fas fa-sync-alt"></i> Sync Calendar</button>
+                    </div>
+
+                    <div class="days-row">
+
+                        <div class="day-box past">
+                            <span class="day-name">Mon</span>
+                            <strong class="day-date">12</strong>
+                        </div>
+
+                        <div class="day-box past">
+                            <span class="day-name">Tue</span>
+                            <strong class="day-date">13</strong>
+                        </div>
+
+                        <div class="day-box has-class">
+                            <span class="day-name">Wed</span>
+                            <strong class="day-date">14</strong>
+                            <span class="class-dot"></span>
+                        </div>
+
+                        <div class="day-box today has-class">
+                            <span class="day-name">Thu</span>
+                            <strong class="day-date">15</strong>
+                            <span class="class-dot"></span>
+                        </div>
+
+                        <div class="day-box">
+                            <span class="day-name">Fri</span>
+                            <strong class="day-date">16</strong>
+                        </div>
+
+                        <div class="day-box">
+                            <span class="day-name">Sat</span>
+                            <strong class="day-date">17</strong>
+                        </div>
+
+                        <div class="day-box">
+                            <span class="day-name">Sun</span>
+                            <strong class="day-date">18</strong>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="pt-card animate-slide-up" style="animation-delay: 0.6s;">
+                    <div class="pt-top-banner">
+                        <span class="pt-tag">Exclusive Session</span>
+                    </div>
+                    <div class="pt-body">
+                        <div class="pt-avatar-wrapper">
+                            <img src="./asset/k2.webp" alt="Trainer" class="pt-avatar">
+                            <div class="online-indicator"></div>
+                        </div>
+
+                        <div class="pt-info">
+                            <h3>Form Correction & Core</h3>
+                            <p class="pt-time"><i class="fas fa-clock"></i> Sunday, 08:00 AM - 09:00 AM</p>
+                            <p class="pt-trainer"><i class="fas fa-user-ninja"></i> Coach David</p>
+                        </div>
+
+                        <div class="pt-action">
+                            <button class="btn-message" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-comment-dots"></i></button>
+                            <button class="btn-primary" onclick="window.location.href='404page.html'">View Plan</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div id="tab-my-classes" class="content-tab">
+
+
+                <div class="card animate-slide-up">
+                    <h2>My Classes ✅</h2>
+                    <p>Explore our wide range of yoga and fitness sessions. Book new classes, track your credits, and
+                        review your amazing progress all in one place.</p>
+
+                    <div class="class-quick-stats">
+                        <div class="cq-stat">
+                            <i class="fas fa-fire-alt"></i>
+                            <div>
+                                <h4>3,200</h4>
+                                <span>Minutes Trained</span>
+                            </div>
+                        </div>
+                        <div class="cq-stat">
+                            <i class="fas fa-heartbeat"></i>
+                            <div>
+                                <h4>24</h4>
+                                <span>Classes Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="membership-credit-card animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="mc-left">
+                        <span class="mc-badge">Pro Member</span>
+                        <h3>ZenFit Unlimited Plan</h3>
+                        <p>Renews automatically on Nov 15, 2026. Access to all premium studios and online sessions.</p>
+                    </div>
+                    <div class="mc-right">
+                        <div class="credit-circle">
+                            <span class="c-num">Unlimited</span>
+                            <span class="c-text">Credits</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="animate-slide-up" style="animation-delay: 0.2s;">
+                    <h3 class="section-title">Explore by Category</h3>
+                    <div class="category-grid">
+                        <div class="category-box">
+                            <div class="cat-icon"><i class="fas fa-yin-yang"></i></div>
+                            <h4>Yoga & Stretch</h4>
+                            <p>12 Classes</p>
+                        </div>
+                        <div class="category-box">
+                            <div class="cat-icon"><i class="fas fa-dumbbell"></i></div>
+                            <h4>Strength & Weights</h4>
+                            <p>8 Classes</p>
+                        </div>
+                        <div class="category-box">
+                            <div class="cat-icon"><i class="fas fa-running"></i></div>
+                            <h4>HIIT & Cardio</h4>
+                            <p>15 Classes</p>
+                        </div>
+                        <div class="category-box">
+                            <div class="cat-icon"><i class="fas fa-spa"></i></div>
+                            <h4>Meditation</h4>
+                            <p>5 Classes</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="animate-slide-up" style="animation-delay: 0.3s; margin-top: 30px;">
+                    <div class="section-header-flex">
+                        <h3 class="section-title">Trending Classes</h3>
+                        <a href="404page.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="trending-classes-container">
+
+                        <div class="trending-card">
+                            <div class="tc-image" style="background-image: url('./asset/p18.webp');">
+                                <span class="tc-level beginner">Beginner</span>
+                            </div>
+                            <div class="tc-content">
+                                <h4>Sunset Yoga Flow</h4>
+                                <p class="tc-meta"><i class="fas fa-user"></i> Coach Sarah • 60 Min</p>
+                                <p class="tc-desc">Perfect for beginners. Gently stretch and unwind as the sun goes
+                                    down.</p>
+                                <div class="tc-footer">
+                                    <span class="tc-spots">3 Spots Left</span>
+                                    <button class="btn-book-sm"
+                                        onclick="window.location.href='404page.html'">Book</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="trending-card">
+                            <div class="tc-image" style="background-image: url('./asset/p11.webp');">
+                                <span class="tc-level advanced">Advanced</span>
+                            </div>
+                            <div class="tc-content">
+                                <h4>Power Pilates</h4>
+                                <p class="tc-meta"><i class="fas fa-user"></i> Coach Mike • 45 Min</p>
+                                <p class="tc-desc">Intense core workout designed to push your limits and build pure
+                                    strength.</p>
+                                <div class="tc-footer">
+                                    <span class="tc-spots">Waitlist Only</span>
+                                    <button class="btn-waitlist-sm" onclick="window.location.href='404page.html'">Join
+                                        Waitlist</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="trending-card">
+                            <div class="tc-image" style="background-image: url('./asset/p16.webp');">
+                                <span class="tc-level intermediate">Intermediate</span>
+                            </div>
+                            <div class="tc-content">
+                                <h4>Kettlebell Burn</h4>
+                                <p class="tc-meta"><i class="fas fa-user"></i> Coach David • 50 Min</p>
+                                <p class="tc-desc">Full body conditioning using dynamic kettlebell movements for max
+                                    calorie burn.</p>
+                                <div class="tc-footer">
+                                    <span class="tc-spots">Available</span>
+                                    <button class="btn-book-sm"
+                                        onclick="window.location.href='404page.html'">Book</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.4s; margin-top: 30px;">
+                    <h3 class="section-title">Past Attendance History</h3>
+                    <div class="history-list">
+
+                        <div class="history-item">
+                            <div class="hi-date">
+                                <span class="hi-day">12</span>
+                                <span class="hi-month">Oct</span>
+                            </div>
+                            <div class="hi-details">
+                                <h4>Morning Vinyasa</h4>
+                                <p>Completed • Studio A • 60 Mins</p>
+                            </div>
+                            <div class="hi-action">
+                                <button class="btn-outline-sm" onclick="window.location.href='404page.html'"><i
+                                        class="fas fa-star"></i> Rate</button>
+                            </div>
+                        </div>
+
+                        <div class="history-item">
+                            <div class="hi-date">
+                                <span class="hi-day">10</span>
+                                <span class="hi-month">Oct</span>
+                            </div>
+                            <div class="hi-details">
+                                <h4>Core Strength & Conditioning</h4>
+                                <p>Completed • Outdoor Turf • 45 Mins</p>
+                            </div>
+                            <div class="hi-action">
+                                <span class="rated-text">Rated 5/5 ⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="history-item missed">
+                            <div class="hi-date">
+                                <span class="hi-day">05</span>
+                                <span class="hi-month">Oct</span>
+                            </div>
+                            <div class="hi-details">
+                                <h4>Sunrise Meditation</h4>
+                                <p>Missed / No-Show • Studio C</p>
+                            </div>
+                            <div class="hi-action">
+                                <span class="missed-text">Missed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="request-class-card animate-slide-up" style="animation-delay: 0.5s;">
+                    <div class="rc-icon"><i class="fas fa-lightbulb"></i></div>
+                    <div class="rc-content">
+                        <h3>Don't see what you're looking for?</h3>
+                        <p>We are always expanding our schedule. Let us know what type of classes, timings, or
+                            instructors you'd love to see next!</p>
+                    </div>
+                    <button class="btn-secondary" onclick="window.location.href='404page.html'">Request a Class</button>
+                </div>
+
+            </div>
+
+
+            <div id="tab-progress-tracker" class="content-tab">
+
+
+                <div class="card animate-slide-up">
+                    <h2>Progress Tracker 📈</h2>
+                    <p>Monitor your body transformation, flexibility milestones, and track how far you've come on your
+                        fitness journey.</p>
+
+                    <div class="core-stats-container">
+                        <div class="core-stat-box">
+                            <div class="cs-icon"><i class="fas fa-weight"></i></div>
+                            <div class="cs-info">
+                                <span class="cs-label">Current Weight</span>
+                                <h4 class="cs-value">68.5 <small>kg</small></h4>
+                                <span class="cs-trend positive"><i class="fas fa-arrow-down"></i> 2.5 kg lost</span>
+                            </div>
+                        </div>
+                        <div class="core-stat-box">
+                            <div class="cs-icon"><i class="fas fa-percentage"></i></div>
+                            <div class="cs-info">
+                                <span class="cs-label">Body Fat</span>
+                                <h4 class="cs-value">18.2 <small>%</small></h4>
+                                <span class="cs-trend positive"><i class="fas fa-arrow-down"></i> 1.1 % dropped</span>
+                            </div>
+                        </div>
+                        <div class="core-stat-box">
+                            <div class="cs-icon"><i class="fas fa-heartbeat"></i></div>
+                            <div class="cs-info">
+                                <span class="cs-label">Current BMI</span>
+                                <h4 class="cs-value">22.4</h4>
+                                <span class="cs-trend neutral"><i class="fas fa-check"></i> Normal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="section-header-flex">
+                        <h3 class="section-title">Weight Trend (Last 6 Months)</h3>
+                        <button class="btn-outline-sm" onclick="window.location.href='404page.html'"><i
+                                class="fas fa-download"></i> Export</button>
+                    </div>
+                    <div class="trend-chart-container">
+
+                        <div class="chart-col">
+                            <div class="chart-point" style="bottom: 80%;"><span>71kg</span></div>
+                            <div class="chart-label">May</div>
+                        </div>
+                        <div class="chart-col">
+                            <div class="chart-point" style="bottom: 70%;"><span>70.2kg</span></div>
+                            <div class="chart-label">Jun</div>
+                        </div>
+                        <div class="chart-col">
+                            <div class="chart-point" style="bottom: 60%;"><span>69.5kg</span></div>
+                            <div class="chart-label">Jul</div>
+                        </div>
+                        <div class="chart-col">
+                            <div class="chart-point" style="bottom: 40%;"><span>68.5kg</span></div>
+                            <div class="chart-label">Aug</div>
+                        </div>
+                        <div class="chart-col">
+                            <div class="chart-point" style="bottom: 45%;"><span>68.8kg</span></div>
+                            <div class="chart-label">Sep</div>
+                        </div>
+                        <div class="chart-col">
+                            <div class="chart-point active-point" style="bottom: 30%;"><span>68.5kg</span></div>
+                            <div class="chart-label">Oct</div>
+                        </div>
+
+
+                        <div class="chart-line-bg"></div>
+                    </div>
+                </div>
+
+
+                <div class="animate-slide-up" style="animation-delay: 0.2s; margin-top: 30px;">
+                    <h3 class="section-title">Active Goals</h3>
+                    <div class="goals-wrapper">
+                        <div class="goal-card">
+                            <div class="goal-header">
+                                <h4><i class="fas fa-bullseye" style="color: var(--primary-red);"></i> Target Weight: 65
+                                    kg</h4>
+                                <span>75%</span>
+                            </div>
+                            <div class="goal-bar-bg">
+                                <div class="goal-bar-fill" style="width: 75%;"></div>
+                            </div>
+                            <p class="goal-meta">3.5 kg more to go!</p>
+                        </div>
+
+                        <div class="goal-card">
+                            <div class="goal-header">
+                                <h4><i class="fas fa-running" style="color: var(--primary-red);"></i> Attend 30 HIIT
+                                    Classes</h4>
+                                <span>40%</span>
+                            </div>
+                            <div class="goal-bar-bg">
+                                <div class="goal-bar-fill" style="width: 40%;"></div>
+                            </div>
+                            <p class="goal-meta">12 / 30 Classes completed</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="animate-slide-up" style="animation-delay: 0.3s; margin-top: 30px;">
+                    <h3 class="section-title">Flexibility & Form</h3>
+                    <div class="flexibility-grid">
+                        <div class="flex-card">
+                            <div class="flex-icon"><i class="fas fa-child"></i></div>
+                            <h4>Sit & Reach</h4>
+                            <p class="flex-current">+ 5 cm (Improved)</p>
+                            <p class="flex-desc">Can now easily touch toes without bending knees.</p>
+                        </div>
+                        <div class="flex-card">
+                            <div class="flex-icon"><i class="fas fa-praying-hands"></i></div>
+                            <h4>Lotus Pose</h4>
+                            <p class="flex-current">Full Lotus Achieved</p>
+                            <p class="flex-desc">Hips are fully open, posture held for 5 mins.</p>
+                        </div>
+                        <div class="flex-card">
+                            <div class="flex-icon"><i class="fas fa-dumbbell"></i></div>
+                            <h4>Plank Hold</h4>
+                            <p class="flex-current">2 Min 15 Sec</p>
+                            <p class="flex-desc">Core strength increased by 45 seconds this month.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.4s; margin-top: 30px;">
+                    <div class="section-header-flex">
+                        <h3 class="section-title">Body Measurements</h3>
+                        <span class="measurement-date">Last updated: Oct 01</span>
+                    </div>
+                    <div class="measurements-table">
+                        <div class="m-row m-header">
+                            <div class="m-col">Body Part</div>
+                            <div class="m-col">Before (May)</div>
+                            <div class="m-col">Current (Oct)</div>
+                            <div class="m-col">Change</div>
+                        </div>
+                        <div class="m-row">
+                            <div class="m-col"><strong>Chest</strong></div>
+                            <div class="m-col">38"</div>
+                            <div class="m-col">36.5"</div>
+                            <div class="m-col change-good">- 1.5"</div>
+                        </div>
+                        <div class="m-row">
+                            <div class="m-col"><strong>Waist</strong></div>
+                            <div class="m-col">34"</div>
+                            <div class="m-col">31.5"</div>
+                            <div class="m-col change-good">- 2.5"</div>
+                        </div>
+                        <div class="m-row">
+                            <div class="m-col"><strong>Arms (Biceps)</strong></div>
+                            <div class="m-col">13"</div>
+                            <div class="m-col">13.5"</div>
+                            <div class="m-col change-good">+ 0.5" (Muscle)</div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+
+            <div id="tab-membership" class="content-tab">
+
+
+                <div class="membership-hero-card animate-slide-up">
+                    <div class="mh-left">
+                        <span class="status-badge active-status"><i class="fas fa-check-circle"></i> Active</span>
+                        <h2>Premium Monthly Plan</h2>
+                        <p class="plan-price">₹1,999 <span>/ month</span></p>
+                        <p class="plan-desc">You have unlimited access to all yoga, HIIT, and meditation classes across
+                            all our studios.</p>
+                    </div>
+                    <div class="mh-right">
+                        <div class="billing-cycle">
+                            <div class="bc-header">
+                                <span>Billing Cycle</span>
+                                <strong>15 Days Left</strong>
+                            </div>
+                            <div class="bc-bar-bg">
+                                <div class="bc-bar-fill" style="width: 50%;"></div>
+                            </div>
+                            <p class="renewal-text"><i class="fas fa-sync-alt"></i> Auto-renews on Nov 15, 2026</p>
+                            <button class="btn-primary" onclick="window.location.href='404page.html'"
+                                style="width: 100%; margin-top: 15px;">Manage Plan</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="animate-slide-up" style="animation-delay: 0.1s; margin-top: 30px;">
+                    <h3 class="section-title">Your Plan Benefits 🌟</h3>
+                    <div class="perks-grid">
+                        <div class="perk-card">
+                            <i class="fas fa-infinity perk-icon"></i>
+                            <h4>Unlimited Classes</h4>
+                            <p>Book as many sessions as you want every month.</p>
+                        </div>
+                        <div class="perk-card">
+                            <i class="fas fa-dumbbell perk-icon"></i>
+                            <h4>Free Equipment</h4>
+                            <p>Complimentary yoga mats and premium towels.</p>
+                        </div>
+                        <div class="perk-card">
+                            <i class="fas fa-video perk-icon"></i>
+                            <h4>Digital Library</h4>
+                            <p>24/7 access to our online workout video library.</p>
+                        </div>
+                        <div class="perk-card">
+                            <i class="fas fa-user-friends perk-icon"></i>
+                            <h4>Guest Passes</h4>
+                            <p>Bring a friend for free twice a month.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="promo-image-card animate-slide-up"
+                    style="animation-delay: 0.2s; margin-top: 30px; background-image: url('./asset/k13.webp');">
+                    <div class="promo-overlay">
+                        <span class="promo-tag">Special Offer</span>
+                        <h3>Love ZenFit? Refer a Friend! ❤️</h3>
+                        <p>Invite your friends to join our fitness family. When they sign up for any premium plan, you
+                            both get 1 month completely free!</p>
+                        <div class="promo-actions">
+                            <button class="btn-primary" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-share-alt"></i> Get Referral Link</button>
+                            <button class="btn-outline-light" onclick="window.location.href='404page.html'">Terms &
+                                Conditions</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.3s; margin-top: 30px;">
+                    <div class="section-header-flex">
+                        <h3 class="section-title">Payment Methods 💳</h3>
+                        <button class="btn-text-red" onclick="window.location.href='404page.html'"><i
+                                class="fas fa-plus"></i> Add New Card</button>
+                    </div>
+
+                    <div class="payment-method-box">
+                        <div class="pm-icon"><i class="fab fa-cc-visa"></i></div>
+                        <div class="pm-details">
+                            <h4>Visa ending in 4242</h4>
+                            <p>Expires 12/28 • <span class="default-tag">Default</span></p>
+                        </div>
+                        <div class="pm-actions">
+                            <button class="btn-outline-sm" onclick="window.location.href='404page.html'">Edit</button>
+                        </div>
+                    </div>
+
+                    <div class="payment-method-box">
+                        <div class="pm-icon"><i class="fab fa-cc-mastercard"></i></div>
+                        <div class="pm-details">
+                            <h4>Mastercard ending in 8899</h4>
+                            <p>Expires 08/27</p>
+                        </div>
+                        <div class="pm-actions">
+                            <button class="btn-outline-sm" onclick="window.location.href='404page.html'">Make
+                                Default</button>
+                            <button class="btn-icon-danger" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="animate-slide-up" style="animation-delay: 0.4s; margin-top: 30px;">
+                    <h3 class="section-title">Billing History 🧾</h3>
+                    <div class="invoice-list">
+                        <div class="invoice-item">
+                            <div class="inv-info">
+                                <h4>Oct 15, 2026</h4>
+                                <p>Premium Monthly Plan</p>
+                            </div>
+                            <div class="inv-amount">
+                                <strong>₹1,999</strong>
+                                <span class="inv-status success">Paid</span>
+                            </div>
+                            <button class="btn-outline-sm" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-download"></i> PDF</button>
+                        </div>
+                        <div class="invoice-item">
+                            <div class="inv-info">
+                                <h4>Sep 15, 2026</h4>
+                                <p>Premium Monthly Plan</p>
+                            </div>
+                            <div class="inv-amount">
+                                <strong>₹1,999</strong>
+                                <span class="inv-status success">Paid</span>
+                            </div>
+                            <button class="btn-outline-sm" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-download"></i> PDF</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="danger-zone-card animate-slide-up" style="animation-delay: 0.5s; margin-top: 30px;">
+                    <div class="dz-content">
+                        <h3>Need a break? ⏸️</h3>
+                        <p>You can pause your membership for up to 2 months without losing your current pricing, or you
+                            can cancel it altogether.</p>
+                    </div>
+                    <div class="dz-actions">
+                        <button class="btn-secondary" onclick="window.location.href='404page.html'">Pause
+                            Membership</button>
+                        <button class="btn-danger-outline" onclick="window.location.href='404page.html'">Cancel
+                            Plan</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div id="tab-profile-settings" class="content-tab">
+
+
+                <div class="card animate-slide-up">
+                    <div class="profile-header-box">
+                        <div class="avatar-upload">
+                            <img src="./asset/i8.webp" alt="Profile" class="profile-pic">
+                            <button class="edit-avatar" onclick="window.location.href='404page.html'"><i
+                                    class="fas fa-camera"></i></button>
+                        </div>
+                        <div class="header-info">
+                            <h2>Profile Settings ⚙️</h2>
+                            <p>Manage your personal details and account preferences.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.1s;">
+                    <h3 class="section-title">Personal Information</h3>
+                    <div class="form-grid">
+                        <div class="input-field"><label>Full Name</label><input type="text" value="Naveenkumar"></div>
+                        <div class="input-field"><label>Email Address</label><input type="email"
+                                value="naveen@example.com"></div>
+                        <div class="input-field"><label>Phone Number</label><input type="tel" value="+91 98765 43210">
+                        </div>
+                        <div class="input-field"><label>Date of Birth</label><input type="date" value="1995-05-20">
+                        </div>
+                    </div>
+                    <button class="btn-primary" onclick="window.location.href='404page.html'"
+                        style="margin-top: 15px;">Save Changes</button>
+                </div>
+
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.4s; margin-top: 20px;">
+                    <h3 class="section-title">Notifications</h3>
+                    <div class="toggle-list">
+                        <div class="toggle-item">
+                            <span>Email Notifications</span>
+                            <label class="switch"><input type="checkbox" checked><span class="slider"></span></label>
+                        </div>
+                        <div class="toggle-item">
+                            <span>SMS Updates</span>
+                            <label class="switch"><input type="checkbox"><span class="slider"></span></label>
+                        </div>
+                        <div class="toggle-item">
+                            <span>Booking Reminders</span>
+                            <label class="switch"><input type="checkbox" checked><span class="slider"></span></label>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="danger-zone-card animate-slide-up" style="animation-delay: 0.5s; margin-top: 20px;">
+                    <div class="dz-content">
+                        <h3>Privacy & Data</h3>
+                        <p>Manage your account visibility and data footprint.</p>
+                    </div>
+                    <div class="dz-actions">
+                        <button class="btn-outline-sm" onclick="window.location.href='404page.html'">Download My
+                            Data</button>
+                        <button class="btn-danger-outline" onclick="window.location.href='404page.html'">Delete
+                            Account</button>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.6s; margin-top: 20px;">
+                    <h3 class="section-title">My Fitness Snapshot</h3>
+                    <div class="snapshot-grid">
+                        <div class="snap-item">
+                            <span class="snap-label">Joined On</span>
+                            <span class="snap-value">Jan 15, 2026</span>
+                        </div>
+                        <div class="snap-item">
+                            <span class="snap-label">Total Workouts</span>
+                            <span class="snap-value">48 Sessions</span>
+                        </div>
+                        <div class="snap-item">
+                            <span class="snap-label">Favorite Class</span>
+                            <span class="snap-value">Vinyasa Flow</span>
+                        </div>
+                        <div class="snap-item">
+                            <span class="snap-label">Total Time Spent</span>
+                            <span class="snap-value">2,880 Mins</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card animate-slide-up" style="animation-delay: 0.7s; margin-top: 20px;">
+                    <h3 class="section-title">Connected Apps & Devices</h3>
+                    <div class="device-list">
+                        <div class="device-item">
+                            <div class="dev-info"><i class="fas fa-watch"></i> Apple Health</div>
+                            <button class="btn-outline-sm connected"
+                                onclick="window.location.href='404page.html'">Connected</button>
+                        </div>
+                        <div class="device-item">
+                            <div class="dev-info"><i class="fas fa-heartbeat"></i> MyFitnessPal</div>
+                            <button class="btn-outline-sm"
+                                onclick="window.location.href='404page.html'">Connect</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const storedEmail = localStorage.getItem('userEmail') || "naveenkumar139117@zenfit.com";
+
+            let extractedName = storedEmail.split('@')[0];
+            extractedName = extractedName.replace(/[._]/g, ' ');
+            extractedName = extractedName.replace(/\b\w/g, char => char.toUpperCase());
+
+            document.getElementById("userNameDisplay").textContent = extractedName;
+            document.getElementById("fullWelcomeName").textContent = extractedName;
+        });
+
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebarOverlay');
+
+            sidebar.classList.toggle('mobile-open');
+
+            if (sidebar.classList.contains('mobile-open')) {
+                overlay.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            } else {
+                overlay.classList.remove('show');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        function switchTab(tabId, element, pageTitle) {
+            document.querySelectorAll('.content-tab').forEach(tab => {
+                tab.classList.remove('active-tab');
+            });
+
+            document.querySelectorAll('.nav-item').forEach(nav => {
+                nav.classList.remove('active');
+            });
+
+            const selectedTab = document.getElementById(tabId);
+            selectedTab.classList.add('active-tab');
+            element.classList.add('active');
+
+            document.getElementById('dynamic-page-title').innerText = pageTitle;
+
+            const animatedElements = selectedTab.querySelectorAll('.animate-slide-up');
+            animatedElements.forEach(el => {
+                el.style.animation = 'none';
+                el.offsetHeight;
+                el.style.animation = null;
+            });
+
+            if (window.innerWidth <= 768) {
+                toggleSidebar();
+            }
+        }
+
+        function logout() {
+            localStorage.removeItem('userEmail');
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+
+</html>

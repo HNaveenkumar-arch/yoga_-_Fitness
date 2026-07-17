@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga & Fitness Studio - Trainer Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard2.css">
+</head>
+
+<body>
+
+
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+
+    <nav class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <a href="index.html"><img src="./asset/red2logo.webp" class="logo" alt="logo"></a>
+
+            <div class="dashboard-type">Trainer Dashboard</div>
+        </div>
+
+        <div class="nav-sections">
+
+            <div class="nav-group">
+                <div class="group-title"><i class="fas fa-calendar-alt"></i> Schedule</div>
+                <a class="nav-item active" onclick="switchTab('tab-weekly-timetable', this, 'Weekly Timetable')">🗓️
+                    Weekly Timetable</a>
+                <a class="nav-item" onclick="switchTab('tab-upcoming-sessions', this, 'Upcoming Sessions')">⏰ Upcoming
+                    Sessions</a>
+            </div>
+
+
+            <div class="nav-group">
+                <div class="group-title"><i class="fas fa-dumbbell"></i> Training</div>
+
+                <a class="nav-item" onclick="switchTab('tab-workout-plans', this, 'Workout Plans')">🧘 Workout Plans</a>
+                <a class="nav-item" onclick="switchTab('tab-session-management', this, 'Session Management')">🎯 Session
+                    Management</a>
+            </div>
+
+
+            <div class="nav-group">
+                <div class="group-title"><i class="fas fa-chart-line"></i> Performance</div>
+                <a class="nav-item" onclick="switchTab('tab-client-feedback', this, 'Client Feedback')">⭐ Client
+                    Feedback</a>
+                <a class="nav-item" onclick="switchTab('tab-achievements', this, 'Achievements')">🏆 Achievements</a>
+            </div>
+        </div>
+
+        <div class="bottom-links">
+            <a href="index.html" class="btn-bottom">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            <a href="login.html" class="btn-bottom btn-logout" onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </div>
+    </nav>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="topbar-left">
+                <div class="menu-toggle" onclick="toggleSidebar()"><i class="fas fa-bars"></i></div>
+
+                <h2 id="dynamic-page-title" class="page-title">Weekly Timetable</h2>
+            </div>
+
+            <div class="profile-area">
+                <div class="profile-info">
+
+                    <span class="profile-name" id="userNameDisplay">Trainer</span>
+                </div>
+                <div class="profile-icon">
+                    <img src="./asset/k7.webp" alt="Profile Image"
+                        style="width: 50px; height: 50px; border-radius: 50%;">
+                </div>
+            </div>
+        </header>
+
+
+        <div class="dashboard-body">
+
+
+            <div id="tab-weekly-timetable" class="content-tab active-tab dashboard-container">
+
+                <div class="card animate-slide-up delay-1 welcome-section">
+                    <div class="welcome-text">
+                        <h2>Welcome back, Coach! 🧘‍♀️</h2>
+                        <p>Hello <strong id="fullWelcomeName" class="highlight-name">Trainer</strong>, here is your
+                            overall schedule for the week. Let's inspire some people today!</p>
+                    </div>
+                </div>
+
+                <div class="card-grid animate-slide-up delay-2">
+                    <div class="stat-card">
+                        <div class="stat-icon">⏱️</div>
+                        <h3>Total Hours</h3>
+                        <p class="stat-number">24<span class="stat-label">hrs</span></p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <h3>Total Clients</h3>
+                        <p class="stat-number">150+</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🔥</div>
+                        <h3>Active Classes</h3>
+                        <p class="stat-number">12</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-3">
+
+                    <div class="card moving-vcard premium-card">
+                        <div class="vcard-header">
+                            <div class="profile-pic"></div>
+                            <div class="profile-info">
+                                <h3>Yoga Master</h3>
+                                <p>Senior Fitness Coach</p>
+                            </div>
+                        </div>
+                        <div class="vcard-body">
+                            <p><strong>Specialty:</strong> Hatha Yoga & HIIT</p>
+                            <p><strong>Rating:</strong> ⭐ 4.9/5 (120 reviews)</p>
+                        </div>
+                        <button class="btn-primary" onclick="window.location.href='404page.html'">View Full
+                            Profile</button>
+                    </div>
+
+                    <div class="card chart-section">
+                        <h3>Weekly Attendance Analytics 📊</h3>
+                        <div class="css-chart">
+                            <div class="bar-container">
+                                <div class="bar" style="height: 60%;"></div><span>Mon</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar" style="height: 85%;"></div><span>Tue</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar" style="height: 40%;"></div><span>Wed</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar" style="height: 90%;"></div><span>Thu</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar" style="height: 75%;"></div><span>Fri</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar" style="height: 100%;"></div><span>Sat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card top-spacing animate-slide-up delay-4 list-section">
+                    <h3>Today's Schedule 📅</h3>
+                    <ul class="schedule-list">
+                        <li>
+                            <div class="time">06:00 AM</div>
+                            <div class="details">
+                                <h4>Morning Vinyasa Flow</h4>
+                                <p>Studio A - 15 Participants</p>
+                            </div>
+                            <div class="status active">Ongoing</div>
+                        </li>
+                        <li>
+                            <div class="time">09:30 AM</div>
+                            <div class="details">
+                                <h4>Core & Strength</h4>
+                                <p>Studio B - 10 Participants</p>
+                            </div>
+                            <div class="status">Upcoming</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-5">
+                    <div class="card">
+                        <h3>Top Client Progress 📈</h3>
+                        <div class="progress-item">
+                            <div class="progress-info">
+                                <span>Arun Kumar - Weight Loss</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-info">
+                                <span>Priya - Flexibility</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="fill" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card premium-banner">
+                        <h3>Manage Studio 🚀</h3>
+                        <p>Add new classes, update schedules, or manage memberships in one click.</p>
+                        <div class="action-buttons">
+                            <button class="btn-outline" onclick="window.location.href='404page.html'">Add
+                                Client</button>
+                            <button class="btn-primary" onclick="window.location.href='404page.html'">New Class</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-6">
+
+                    <div class="card image-card">
+                        <img src="./asset/p2.webp" alt="Yoga Workshop">
+                        <div class="image-card-content">
+                            <h3>Weekend Retreat 🌿</h3>
+                            <p>Join our special outdoor meditation session this Sunday. Refresh your mind and body.</p>
+                            <button class="btn-primary" onclick="window.location.href='404page.html'"
+                                style="width: 100%;">Register Now</button>
+                        </div>
+                    </div>
+
+                    <div class="card image-card">
+                        <img src="./asset/p13.webp" alt="Fitness Gear">
+                        <div class="image-card-content">
+                            <h3>Studio Merchandise 🛍️</h3>
+                            <p>New arrivals! Get 20% off on all premium yoga mats and studio apparel this week.</p>
+                            <button class="btn-outline" onclick="window.location.href='404page.html'"
+                                style="width: 100%; border-color: var(--primary-red); color: var(--primary-red);">Shop
+                                Now</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div id="tab-upcoming-sessions" class="content-tab dashboard-container">
+
+                <div class="card animate-slide-up delay-1">
+                    <h2>Upcoming Sessions ⏰</h2>
+                    <p>Your classes scheduled for today and tomorrow. You have <strong>3 classes</strong> remaining
+                        today.</p>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-2">
+
+                    <div class="card">
+                        <h3>Today's Timeline ⏳</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot active-dot"></div>
+                                <div class="timeline-time">05:00 PM</div>
+                                <div class="timeline-content">
+                                    <h4>HIIT Cardio</h4>
+                                    <p>Studio B • 20 Participants</p>
+                                    <span class="status active">Starting Soon</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-time">07:00 PM</div>
+                                <div class="timeline-content">
+                                    <h4>Evening Vinyasa</h4>
+                                    <p>Studio A • 12 Participants</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-time">08:30 PM</div>
+                                <div class="timeline-content">
+                                    <h4>Meditation & Cool Down</h4>
+                                    <p>Zen Room • 8 Participants</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>July 2026 📅</h3>
+                        <div class="calendar-widget">
+                            <div class="cal-header">
+                                <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+                            </div>
+                            <div class="cal-grid">
+                                <span class="cal-day disabled">12</span>
+                                <span class="cal-day disabled">13</span>
+                                <span class="cal-day disabled">14</span>
+                                <span class="cal-day disabled">15</span>
+                                <span class="cal-day active">16</span>
+                                <span class="cal-day has-class">17</span>
+                                <span class="cal-day has-class">18</span>
+                                <span class="cal-day">19</span>
+                                <span class="cal-day">20</span>
+                                <span class="cal-day has-class">21</span>
+                                <span class="cal-day">22</span>
+                                <span class="cal-day">23</span>
+                                <span class="cal-day has-class">24</span>
+                                <span class="cal-day">25</span>
+                            </div>
+                        </div>
+                        <p class="cal-note"><span class="dot-indicator"></span> Days with scheduled classes</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-4">
+
+                    <div class="card image-card">
+                        <img src="./asset/p18.webp" alt="Sunrise Yoga">
+                        <div class="image-card-content">
+                            <h3>Tomorrow's Highlight 🌅</h3>
+                            <h4>Sunrise Yoga @ 6:00 AM</h4>
+                            <p>Start the day fresh on the Rooftop. Make sure the yoga mats are arranged by 5:45 AM.</p>
+                            <button class="btn-primary" onclick="window.location.href='404page.html'"
+                                style="width: 100%;">Prepare Studio</button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Next Class Roster 👥</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light);">HIIT Cardio (5:00
+                            PM)</p>
+                        <div class="participant-list">
+                            <div class="participant">
+                                <div class="avatar">AK</div>
+                                <div class="part-info">
+                                    <h4>Arun Kumar</h4>
+                                    <p>Regular • Paid</p>
+                                </div>
+                            </div>
+                            <div class="participant">
+                                <div class="avatar">SP</div>
+                                <div class="part-info">
+                                    <h4>Sneha Priya</h4>
+                                    <p>Trial • Pending</p>
+                                </div>
+                            </div>
+                            <div class="participant">
+                                <div class="avatar">RJ</div>
+                                <div class="part-info">
+                                    <h4>Rahul J</h4>
+                                    <p>Regular • Paid</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-outline" onclick="window.location.href='404page.html'"
+                            style="width: 100%; margin-top: 15px;">View All 20
+                            Participants</button>
+                    </div>
+                </div>
+
+                <div class="card premium-banner top-spacing animate-slide-up delay-6">
+                    <h3>Need to notify your clients? 🔔</h3>
+                    <p>Send a quick push notification or SMS reminder to all participants for today's remaining
+                        sessions.</p>
+                    <div class="action-buttons">
+                        <button class="btn-outline" onclick="window.location.href='404page.html'">Send SMS</button>
+                        <button class="btn-primary" onclick="window.location.href='404page.html'">Send App
+                            Notification</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div id="tab-workout-plans" class="content-tab dashboard-container">
+
+                <div class="card animate-slide-up delay-1">
+                    <h2>Workout Plans 🧘</h2>
+                    <p>Create, assign, and modify workout routines for your assigned members and private clients.</p>
+                </div>
+
+                <div class="card-grid top-spacing animate-slide-up delay-2">
+                    <div class="stat-card">
+                        <div class="stat-icon">📄</div>
+                        <h3>Active Templates</h3>
+                        <p class="stat-number">18</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <h3>Assigned Clients</h3>
+                        <p class="stat-number">45</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⚠️</div>
+                        <h3>Needs Update</h3>
+                        <p class="stat-number">3</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-3">
+                    <div class="card image-card">
+                        <img src="./asset/p3.webp" alt="Core Yoga Plan">
+                        <div class="image-card-content">
+                            <span class="badge">Beginner Friendly</span>
+                            <h3 style="margin-top: 10px;">7-Day Core Yoga 🌿</h3>
+                            <p>A complete week-long plan focusing on core strength, flexibility, and breathing
+                                techniques.</p>
+                            <button class="btn-outline-red hover-grow" onclick="window.location.href='404page.html'"
+                                style="width: 100%; margin-top: 15px;">View All
+                                Clients</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-4">
+                    <div class="card">
+                        <h3>Client Assignments 👥</h3>
+                        <ul class="schedule-list">
+                            <li>
+                                <div class="details">
+                                    <h4>Ramesh Kumar</h4>
+                                    <p>Plan: 30-Day Fat Burn</p>
+                                </div>
+                                <div class="status active">Week 2/4</div>
+                            </li>
+                            <li>
+                                <div class="details">
+                                    <h4>Anita S</h4>
+                                    <p>Plan: Posture Correction</p>
+                                </div>
+                                <div class="status">Completed</div>
+                            </li>
+                            <li>
+                                <div class="details">
+                                    <h4>Karthik</h4>
+                                    <p>Plan: Advanced Calisthenics</p>
+                                </div>
+                                <div class="status warning-status">Pending Review</div>
+                            </li>
+                        </ul>
+                        <button class="btn-outline-red hover-grow" onclick="window.location.href='404page.html'"
+                            style="width: 100%; margin-top: 15px;">View All
+                            Clients</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>Workout Library 📚</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Browse pre-made templates by category.</p>
+                        <div class="category-grid">
+                            <div class="category-item">
+                                <div class="cat-icon">🧘</div>
+                                <span>Flexibility</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="cat-icon">💪</div>
+                                <span>Strength</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="cat-icon">🏃</div>
+                                <span>Cardio</span>
+                            </div>
+                            <div class="category-item">
+                                <div class="cat-icon">🔋</div>
+                                <span>Endurance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-5">
+
+                    <div class="card">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                            <h3>Video Guides 🎥</h3>
+                            <button class="btn-outline" onclick="window.location.href='404page.html'"
+                                style="padding: 5px 10px; font-size: 0.8rem;">+ Add
+                                Video</button>
+                        </div>
+                        <p
+                            style="font-size: 0.85rem; color: var(--text-light); margin-top: -15px; margin-bottom: 15px;">
+                            Quick reference videos for your clients.</p>
+
+                        <div class="video-grid">
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="./asset/p11.webp" alt="Yoga Pose">
+
+                                </div>
+                                <h4>Surya Namaskar Steps</h4>
+                                <p>• Beginner</p>
+                            </div>
+                            <div class="video-card">
+                                <div class="video-thumbnail">
+                                    <img src="./asset/p4.webp" alt="Plank Form">
+
+                                </div>
+                                <h4>Perfect Plank Form</h4>
+                                <p>• Core</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Recent Activity ⚡</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Latest updates from your clients' workouts.</p>
+
+                        <div class="activity-log">
+                            <div class="activity-item">
+                                <div class="activity-icon bg-green">✅</div>
+                                <div class="activity-details">
+                                    <p><strong>Arun Kumar</strong> completed Day 5 of Fat Burn.</p>
+                                    <span class="activity-time">10 mins ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon bg-red">📝</div>
+                                <div class="activity-details">
+                                    <p>You assigned <strong>Core Yoga</strong> to Priya.</p>
+                                    <span class="activity-time">2 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon bg-yellow">💬</div>
+                                <div class="activity-details">
+                                    <p><strong>Rahul</strong> asked a question about posture.</p>
+                                    <span class="activity-time">Yesterday, 4:30 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-outline" onclick="window.location.href='404page.html'"
+                            style="width: 100%; margin-top: 15px; border: none; background: var(--bg-light); color: var(--text-dark);">View
+                            Full Log</button>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div id="tab-session-management" class="content-tab dashboard-container">
+
+
+                <div class="card animate-slide-up delay-1 interactive-card">
+                    <h2>Session Management 🎯</h2>
+                    <p>Easily manage your studio sessions, track attendance, and monitor studio readiness with a single
+                        click.</p>
+                    <div class="action-buttons" style="justify-content: flex-start; margin-top: 15px;">
+                        <button class="btn-primary hover-grow" onclick="window.location.href='404page.html'">📱 Scan
+                            Member QR</button>
+
+
+                        <button class="btn-outline hover-grow" onclick="window.location.href='404page.html'"
+                            style="border-color: var(--primary-red); color: var(--primary-red);">📥 Export
+                            Roster</button>
+                    </div>
+                </div>
+
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-2">
+
+
+                    <div class="card interactive-card">
+                        <h3>Today's Attendance 📊</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Quick overview of checked-in members.</p>
+
+                        <div class="attendance-progress-list">
+                            <div class="progress-item hover-lift"
+                                style="padding: 10px; border: 1px solid var(--active-bg); border-radius: 8px;">
+                                <div class="progress-info">
+                                    <span><strong>Morning Vinyasa</strong> (06:00 AM)</span>
+                                    <span style="color: #155724; font-weight: bold;">15/15 Present</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="fill bg-green" style="width: 100%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress-item hover-lift"
+                                style="padding: 10px; border: 1px solid var(--active-bg); border-radius: 8px; margin-top: 10px;">
+                                <div class="progress-info">
+                                    <span><strong>Core & Strength</strong> (09:30 AM)</span>
+                                    <span style="color: var(--primary-red); font-weight: bold;">8/10 Present</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="fill" style="width: 80%;"></div>
+                                </div>
+                                <button class="btn-outline btn-small hover-grow"
+                                    onclick="window.location.href='404page.html'"
+                                    style="margin-top: 12px; width: 100%; border-color: var(--primary-red); color: var(--primary-red);">Mark
+                                    Remaining 2</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="card interactive-card">
+                        <h3>Studio Readiness 🧘‍♂️</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Tap to confirm pre-class setup for Studio A.</p>
+
+                        <div class="readiness-grid">
+                            <div class="ready-item hover-grow active-ready">
+                                <span class="icon">🌡️</span> AC / Temp
+                            </div>
+                            <div class="ready-item hover-grow active-ready">
+                                <span class="icon">🎵</span> Audio System
+                            </div>
+                            <div class="ready-item hover-grow pending-ready">
+                                <span class="icon">🧎</span> Yoga Mats
+                            </div>
+                            <div class="ready-item hover-grow pending-ready">
+                                <span class="icon">💧</span> Water Station
+                            </div>
+                        </div>
+                        <button class="btn-primary hover-grow" onclick="window.location.href='404page.html'"
+                            style="width: 100%; margin-top: 15px;">Mark All
+                            Ready</button>
+                    </div>
+                </div>
+
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-3">
+
+
+                    <div class="card interactive-card">
+                        <h3>Recent Session Logs ⚡</h3>
+                        <div class="session-log-list">
+                            <div class="log-item hover-lift">
+                                <div class="log-icon" style="background-color: #d4edda; color: #155724;">✓</div>
+                                <div class="log-details">
+                                    <h4>HIIT Cardio</h4>
+                                    <p>Session completed successfully.</p>
+                                </div>
+                                <span class="log-date">10:30 AM</span>
+                            </div>
+                            <div class="log-item hover-lift">
+                                <div class="log-icon"
+                                    style="background-color: var(--active-bg); color: var(--primary-red);">✕</div>
+                                <div class="log-details">
+                                    <h4>Evening Vinyasa</h4>
+                                    <p>Cancelled due to maintenance.</p>
+                                </div>
+                                <span class="log-date">Yesterday</span>
+                            </div>
+                        </div>
+                        <button class="btn-outline hover-grow" onclick="window.location.href='404page.html'"
+                            style="width: 100%; margin-top: 15px; border: none; background: var(--bg-light); color: var(--text-dark);">View
+                            Full History</button>
+                    </div>
+
+
+                    <div class="card interactive-card">
+                        <h3>Substitute Status 🔄</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Track your upcoming leaves and assigned trainers.</p>
+
+                        <div class="substitute-cards">
+                            <div class="sub-card hover-lift">
+                                <div class="sub-icon">📅</div>
+                                <div class="sub-info">
+                                    <h4>Tomorrow, 06:00 AM</h4>
+                                    <p>Substitute: <strong>Rahul J</strong></p>
+                                </div>
+                                <span class="badge" style="background-color: #d4edda; color: #155724;">Approved</span>
+                            </div>
+                            <div class="sub-card hover-lift">
+                                <div class="sub-icon">⏳</div>
+                                <div class="sub-info">
+                                    <h4>Friday, 05:00 PM</h4>
+                                    <p>Substitute: <strong>Not Assigned</strong></p>
+                                </div>
+                                <span class="badge" style="background-color: #fff3cd; color: #856404;">Pending</span>
+                            </div>
+                        </div>
+                        <button class="btn-outline hover-grow" onclick="window.location.href='404page.html'"
+                            style="width: 100%; margin-top: 15px; border-color: var(--primary-red); color: var(--primary-red);">+
+                            Request Leave</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+            <div id="tab-client-feedback" class="content-tab dashboard-container">
+
+
+                <div class="card animate-slide-up delay-1 interactive-card feedback-header">
+                    <div class="header-text">
+                        <h2>Client Feedback ⭐</h2>
+                        <p>Track how your clients feel about your sessions. Celebrate your wins and find areas to grow.
+                        </p>
+                    </div>
+                    <div class="overall-rating">
+                        <h1 class="rating-number">4.8</h1>
+                        <div class="stars">⭐⭐⭐⭐<span>⭐</span></div>
+                        <span class="review-count">Based on 124 reviews</span>
+                    </div>
+                </div>
+
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-2">
+
+
+                    <div class="card interactive-card">
+                        <h3>Rating Breakdown 📊</h3>
+                        <div class="rating-breakdown-list">
+                            <div class="rating-bar-item hover-lift">
+                                <span>5 Star</span>
+                                <div class="progress-bar">
+                                    <div class="fill" style="width: 85%; background-color: #28a745;"></div>
+                                </div>
+                                <span>105</span>
+                            </div>
+                            <div class="rating-bar-item hover-lift">
+                                <span>4 Star</span>
+                                <div class="progress-bar">
+                                    <div class="fill" style="width: 10%; background-color: #8bc34a;"></div>
+                                </div>
+                                <span>12</span>
+                            </div>
+                            <div class="rating-bar-item hover-lift">
+                                <span>3 Star</span>
+                                <div class="progress-bar">
+                                    <div class="fill" style="width: 5%; background-color: #ffc107;"></div>
+                                </div>
+                                <span>5</span>
+                            </div>
+                            <div class="rating-bar-item hover-lift">
+                                <span>2 Star</span>
+                                <div class="progress-bar">
+                                    <div class="fill" style="width: 2%; background-color: #fd7e14;"></div>
+                                </div>
+                                <span>2</span>
+                            </div>
+                            <div class="rating-bar-item hover-lift">
+                                <span>1 Star</span>
+                                <div class="progress-bar">
+                                    <div class="fill" style="width: 0%; background-color: var(--primary-red);"></div>
+                                </div>
+                                <span>0</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="card interactive-card">
+                        <h3>Top Rated Classes 🏆</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Sessions your clients love the most.</p>
+                        <ul class="performance-list">
+                            <li class="hover-lift">
+                                <div class="perf-info">
+                                    <h4>🥇 Morning Vinyasa Flow</h4>
+                                    <span>4.9 Average (50 reviews)</span>
+                                </div>
+                            </li>
+                            <li class="hover-lift">
+                                <div class="perf-info">
+                                    <h4>🥈 Core & Strength</h4>
+                                    <span>4.8 Average (42 reviews)</span>
+                                </div>
+                            </li>
+                            <li class="hover-lift">
+                                <div class="perf-info">
+                                    <h4>🥉 HIIT Cardio</h4>
+                                    <span>4.6 Average (32 reviews)</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="card top-spacing animate-slide-up delay-3 interactive-card">
+                    <h3>Recent Reviews 💬</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                        Latest feedback directly from your attendees.</p>
+
+                    <div class="reviews-grid">
+                        <div class="review-card hover-grow">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">SP</div>
+                                <div class="reviewer-info">
+                                    <h4>Sneha Priya</h4>
+                                    <span>Morning Vinyasa • 2 days ago</span>
+                                </div>
+                            </div>
+                            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"Amazing energy during the class! The trainer is very patient and
+                                corrects postures well. Highly recommended."</p>
+                        </div>
+
+                        <div class="review-card hover-grow">
+                            <div class="review-header">
+                                <div class="reviewer-avatar" style="background-color: #e3f2fd; color: #1976d2;">RJ</div>
+                                <div class="reviewer-info">
+                                    <h4>Rahul J</h4>
+                                    <span>HIIT Cardio • 3 days ago</span>
+                                </div>
+                            </div>
+                            <div class="review-stars">⭐⭐⭐⭐<span>⭐</span></div>
+                            <p class="review-text">"Intense workout! Really pushed my limits today. The music selection
+                                was also on point."</p>
+                        </div>
+
+                        <div class="review-card hover-grow">
+                            <div class="review-header">
+                                <div class="reviewer-avatar" style="background-color: #fff3cd; color: #856404;">AK</div>
+                                <div class="reviewer-info">
+                                    <h4>Arun Kumar</h4>
+                                    <span>Core & Strength • 1 week ago</span>
+                                </div>
+                            </div>
+                            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"I can already feel the difference in my core strength after just 2
+                                weeks. Great guidance."</p>
+                        </div>
+                    </div>
+                    <button class="btn-outline hover-grow" onclick="window.location.href='404page.html'"
+                        style="width: 100%; margin-top: 15px; border-color: var(--primary-red); color: var(--primary-red);">Read
+                        All 124 Reviews</button>
+                </div>
+
+
+                <div class="card top-spacing animate-slide-up delay-4 interactive-card premium-banner"
+                    style="background: linear-gradient(135deg, var(--white) 0%, var(--active-bg) 100%); border: 1px solid var(--active-bg); color: var(--text-dark); text-align: left;">
+                    <h3 style="color: var(--primary-red);">Trainer Insights 💡</h3>
+                    <p style="margin-bottom: 15px;">Based on recent feedback, here are a few areas members highlighted
+                        for improvement:</p>
+
+                    <div class="insight-list">
+                        <div class="insight-item hover-lift"
+                            style="background: var(--white); padding: 12px; border-radius: 8px; margin-bottom: 10px; border-left: 4px solid #ffc107; box-shadow: var(--shadow-sm);">
+                            <strong>Audio Clarity:</strong> 3 members mentioned the music was slightly too loud during
+                            the cool-down phase.
+                        </div>
+                        <div class="insight-item hover-lift"
+                            style="background: var(--white); padding: 12px; border-radius: 8px; border-left: 4px solid #17a2b8; box-shadow: var(--shadow-sm);">
+                            <strong>Pacing:</strong> A few beginners requested slightly longer breaks between sets in
+                            the HIIT classes.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+            <div id="tab-achievements" class="content-tab dashboard-container">
+
+
+                <div class="card animate-slide-up delay-1 interactive-card">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                        <div>
+                            <h2>Achievements 🏆</h2>
+                            <p>Track your milestones, certifications completed, and awards.</p>
+                        </div>
+                        <div class="impact-stats" style="display: flex; gap: 15px;">
+                            <div class="impact-box">
+                                <span class="impact-num">500+</span>
+                                <span class="impact-text">Lives Impacted</span>
+                            </div>
+                            <div class="impact-box">
+                                <span class="impact-num" style="color: #ffc107;">4.9</span>
+                                <span class="impact-text">Global Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="dashboard-split top-spacing animate-slide-up delay-2">
+
+
+                    <div class="card interactive-card">
+                        <h3>Trophy Cabinet 🏅</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Badges you have unlocked during your journey.</p>
+
+                        <div class="badge-grid">
+                            <div class="badge-item hover-grow">
+                                <div class="badge-icon gold-badge">👑</div>
+                                <h4>Trainer of the Month</h4>
+                                <span>May 2026</span>
+                            </div>
+                            <div class="badge-item hover-grow">
+                                <div class="badge-icon silver-badge">🔥</div>
+                                <h4>100+ Classes</h4>
+                                <span>Unlocked</span>
+                            </div>
+                            <div class="badge-item hover-grow">
+                                <div class="badge-icon bronze-badge">⭐</div>
+                                <h4>5-Star Streak</h4>
+                                <span>10 Weeks</span>
+                            </div>
+                            <div class="badge-item locked-badge hover-grow">
+                                <div class="badge-icon">🔒</div>
+                                <h4>Master Yogi</h4>
+                                <span>500+ Classes</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="card interactive-card">
+                        <h3>Certifications 📜</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">
+                            Verified fitness and yoga certifications.</p>
+
+                        <div class="cert-list">
+                            <div class="cert-item hover-lift">
+                                <div class="cert-icon bg-green">✓</div>
+                                <div class="cert-details">
+                                    <h4>Advanced Hatha Yoga (RYT 200)</h4>
+                                    <p>Yoga Alliance • Issued: Jan 2025</p>
+                                </div>
+                                <button class="btn-outline btn-small hover-grow"
+                                    onclick="window.location.href='404page.html'"
+                                    style="border: none; background: var(--bg-light); color: var(--primary-red);">View</button>
+                            </div>
+                            <div class="cert-item hover-lift">
+                                <div class="cert-icon bg-green">✓</div>
+                                <div class="cert-details">
+                                    <h4>HIIT Instructor Certification</h4>
+                                    <p>ACE Fitness • Issued: Aug 2025</p>
+                                </div>
+                                <button class="btn-outline btn-small hover-grow"
+                                    onclick="window.location.href='404page.html'"
+                                    style="border: none; background: var(--bg-light); color: var(--primary-red);">View</button>
+                            </div>
+                            <div class="cert-item hover-lift"
+                                style="border: 2px dashed #ddd; background: var(--bg-light);">
+                                <div class="cert-icon" style="background: #fff3cd; color: #856404;">⏳</div>
+                                <div class="cert-details">
+                                    <h4>Nutrition Coach Level 1</h4>
+                                    <p>In Progress • 75% Completed</p>
+                                </div>
+                                <button class="btn-primary btn-small hover-grow"
+                                    onclick="window.location.href='404page.html'">Resume</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card top-spacing animate-slide-up delay-4 interactive-card">
+                    <h3>Career Milestones 🚀</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: -5px; margin-bottom: 15px;">Your
+                        journey with our studio so far.</p>
+
+                    <div class="horizontal-timeline">
+                        <div class="h-timeline-item">
+                            <div class="h-dot active-dot"></div>
+                            <div class="h-content">
+                                <span class="h-date">Jan 2025</span>
+                                <h4>Joined Studio</h4>
+                            </div>
+                        </div>
+                        <div class="h-timeline-item">
+                            <div class="h-dot active-dot"></div>
+                            <div class="h-content">
+                                <span class="h-date">Jun 2025</span>
+                                <h4>First 50 Clients</h4>
+                            </div>
+                        </div>
+                        <div class="h-timeline-item">
+                            <div class="h-dot active-dot"></div>
+                            <div class="h-content">
+                                <span class="h-date">Dec 2025</span>
+                                <h4>100% Rating</h4>
+                            </div>
+                        </div>
+                        <div class="h-timeline-item">
+                            <div class="h-dot"></div>
+                            <div class="h-content">
+                                <span class="h-date" style="color: var(--text-light);">Upcoming</span>
+                                <h4 style="color: var(--text-light);">Senior Coach</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card top-spacing animate-slide-up delay-5 premium-banner interactive-card hover-grow"
+                    style="text-align: center;">
+                    <h3 style="color: var(--white);">Unlock "Master Trainer" Status 🌟</h3>
+                    <p style="margin-bottom: 15px; color: rgba(255,255,255,0.9);">You are just <strong>12
+                            sessions</strong> away from becoming a Master Trainer. Keep up the great work!</p>
+                    <div class="progress-bar"
+                        style="background: rgba(255,255,255,0.2); height: 10px; margin: 0 auto 15px auto; max-width: 400px;">
+                        <div class="fill" style="width: 88%; background: #FFD700;"></div>
+                    </div>
+                    <button class="btn-outline-white hover-grow" onclick="window.location.href='404page.html'">View
+                        Requirements</button>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const storedEmail = localStorage.getItem('userEmail') || "trainer@zenfit.com";
+
+
+            let extractedName = storedEmail.split('@')[0];
+            extractedName = extractedName.replace(/[._]/g, ' ');
+            extractedName = extractedName.replace(/\b\w/g, char => char.toUpperCase());
+
+
+            document.getElementById("userNameDisplay").textContent = extractedName;
+
+            document.getElementById("fullWelcomeName").textContent = extractedName;
+        });
+
+
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebarOverlay');
+
+            sidebar.classList.toggle('mobile-open');
+
+            if (sidebar.classList.contains('mobile-open')) {
+                overlay.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            } else {
+                overlay.classList.remove('show');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+
+        function switchTab(tabId, clickedElement, title) {
+
+            const allTabs = document.querySelectorAll('.content-tab');
+            allTabs.forEach(tab => {
+                tab.classList.remove('active-tab');
+            });
+
+
+            const targetTab = document.getElementById(tabId);
+            if (targetTab) {
+                targetTab.classList.add('active-tab');
+            }
+
+
+            const allNavItems = document.querySelectorAll('.nav-item');
+            allNavItems.forEach(item => {
+                item.classList.remove('active');
+            });
+
+
+            if (clickedElement) {
+                clickedElement.classList.add('active');
+            }
+
+
+            const headerTitle = document.getElementById('dynamic-page-title');
+            if (headerTitle && title) {
+                headerTitle.innerText = title;
+            }
+        }
+
+
+        function logout() {
+            localStorage.removeItem('userEmail');
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+
+</html>

@@ -35,7 +35,7 @@
 
         body {
             background: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.5)),
-                url('https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat fixed;
+                url('./asset/k20.webp') center/cover no-repeat fixed;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -509,14 +509,14 @@
 
 
         <div class="role-selector">
-            <div class="role-card" id="role-member">
+            <div class="role-card active" id="role-member">
                 <div class="role-top">
                     <i class="fa-solid fa-user"></i> Member
                 </div>
                 <div class="role-bottom">Dashboard</div>
             </div>
 
-            <div class="role-card active" id="role-trainer">
+            <div class="role-card" id="role-trainer">
                 <div class="role-top">
                     <i class="fa-solid fa-dumbbell"></i> Trainer
                 </div>
@@ -548,7 +548,7 @@
                 <a href="#" class="forgot-pwd">Forgot Password?</a>
             </div>
 
-            <button type="submit" class="btn-submit" id="submitBtn">Login as Trainer</button>
+            <button type="submit" class="btn-submit" id="submitBtn">Login as </button>
         </form>
 
 
@@ -570,13 +570,11 @@
     <script>
         document.addEventListener("DOMContentLoaded", () => {
 
-
-
-
-            let currentRole = 'trainer';
+            let currentRole = 'member'; // Default role
             const memberCard = document.getElementById('role-member');
             const trainerCard = document.getElementById('role-trainer');
             const submitBtn = document.getElementById('submitBtn');
+
 
             memberCard.addEventListener('click', () => {
                 currentRole = 'member';
@@ -611,7 +609,7 @@
 
 
             document.getElementById('loginForm').addEventListener('submit', (e) => {
-                e.preventDefault();
+                e.preventDefault(); 
 
                 const emailInput = document.getElementById('email');
                 const emailError = document.getElementById('emailError');
@@ -652,13 +650,17 @@
                     submitBtn.style.opacity = '0.8';
                     submitBtn.disabled = true;
 
-                    setTimeout(() => {
-                        alert("Login Successful! Redirecting to " + currentRole + " dashboard.");
 
-                        submitBtn.innerText = 'Login as ' + (currentRole === 'member' ? 'Member' : 'Trainer');
-                        submitBtn.style.opacity = '1';
-                        submitBtn.disabled = false;
-                    }, 1500);
+                    localStorage.setItem('userEmail', emailInput.value);
+
+                    setTimeout(() => {
+
+                        if (currentRole === 'member') {
+                            window.location.href = 'dashboard1.html';
+                        } else if (currentRole === 'trainer') {
+                            window.location.href = 'dashboard2.html';
+                        }
+                    }, 1500); 
                 }
             });
         });

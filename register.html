@@ -8,7 +8,7 @@
     <meta property="og:description" content="Join our premium fitness and yoga community today.">
     <meta name="description" content="Create an account at ZenFit Studio to start your personalized wellness journey.">
     <link rel="icon" type="image/png" href="./asset/logo_Favicon.webp">
-     
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <title>Create Account - ZenFit Studio</title>
 
@@ -36,7 +36,7 @@
         body {
 
             background: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.5)),
-                url('https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat fixed;
+                url('./asset/k20.webp') center/cover no-repeat fixed;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -465,14 +465,14 @@
 
 <body>
 
-     
+
     <a href="index.html" class="back-home-btn">
         <i class="fa-solid fa-arrow-left"></i> Back to Home
     </a>
 
-    
 
-     
+
+
     <div class="register-container">
 
         <a href="index.html" class="logo">
@@ -484,7 +484,7 @@
             <p>Join our premium fitness community</p>
         </div>
 
-         
+
         <div class="role-selector">
             <div class="role-card active" id="reg-member">
                 <div class="role-top">
@@ -501,7 +501,7 @@
             </div>
         </div>
 
-         
+
         <form id="registerForm" novalidate>
 
             <div class="input-group" id="nameGroup">
@@ -541,7 +541,7 @@
             <button type="submit" class="btn-submit" id="submitBtn">Create Member Account</button>
         </form>
 
-         
+
         <div class="social-login">
             <p>Or sign up with</p>
             <div class="social-icons">
@@ -556,13 +556,13 @@
         </div>
     </div>
 
-     
+
     <script>
         document.addEventListener("DOMContentLoaded", () => {
 
-            
 
- 
+
+
             let currentRole = 'member';
             const memberCard = document.getElementById('reg-member');
             const trainerCard = document.getElementById('reg-trainer');
@@ -582,7 +582,7 @@
                 submitBtn.innerText = 'Create Trainer Account';
             });
 
- 
+
             const setupPasswordToggle = (toggleBtnId, inputId, iconId) => {
                 document.getElementById(toggleBtnId).addEventListener('click', () => {
                     const input = document.getElementById(inputId);
@@ -602,7 +602,7 @@
             setupPasswordToggle('toggleEye1', 'regPwd', 'eyeIcon1');
             setupPasswordToggle('toggleEye2', 'confirmPwd', 'eyeIcon2');
 
- 
+
             document.getElementById('registerForm').addEventListener('submit', (e) => {
                 e.preventDefault();
 
@@ -623,10 +623,10 @@
 
                 let isValid = true;
 
- 
+
                 const nameRegex = /^[A-Za-z\s]+$/;
 
- 
+
                 if (nameInput.value.trim() === '') {
                     nameGroup.classList.add('input-error');
                     nameError.innerText = 'Full Name is required';
@@ -647,7 +647,7 @@
                     nameError.style.display = 'none';
                 }
 
- 
+
                 if (emailInput.value.trim() === '' || !emailInput.value.includes('@')) {
                     emailGroup.classList.add('input-error');
                     emailError.innerText = 'Please enter a valid email address';
@@ -658,7 +658,7 @@
                     emailError.style.display = 'none';
                 }
 
- 
+
                 if (pwdInput.value === '') {
                     pwdGroup.classList.add('input-error');
                     pwdError.innerText = 'Password is required';
@@ -674,7 +674,7 @@
                     pwdError.style.display = 'none';
                 }
 
- 
+
                 if (cpwdInput.value === '') {
                     cpwdGroup.classList.add('input-error');
                     cpwdError.innerText = 'Please confirm your password';
@@ -690,20 +690,20 @@
                     cpwdError.style.display = 'none';
                 }
 
- 
+
                 if (isValid) {
                     submitBtn.innerText = 'Creating Account...';
                     submitBtn.style.opacity = '0.8';
                     submitBtn.disabled = true;
 
                     setTimeout(() => {
-                        alert("Account created successfully! Redirecting to login page.");
+
                         window.location.href = 'login.html';
                     }, 1500);
                 }
             });
 
- 
+
             const clearError = (inputId, groupId, errorId) => {
                 document.getElementById(inputId).addEventListener('input', function () {
                     document.getElementById(groupId).classList.remove('input-error');
