@@ -602,6 +602,9 @@ input:checked + .slider:before {
     width: 100%;
     max-width: 100%;
   }
+  .discount-badge {
+    padding: 0;
+  }
 }
 
 .benefits-section {
